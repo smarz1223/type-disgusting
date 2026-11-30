@@ -1,16 +1,16 @@
 # Type Disgusting Reconciliation: PASS
-Updated 2026-11-29 19:29 UTC | Weeks entered: 8 | Yahoo totals verified through week 8
+Updated 2026-11-30 14:16 UTC | Weeks entered: 9 | Yahoo totals verified through week 9
 
 | Team | Free For All total | Yahoo official | Game log (daily) | Current week so far |
 |---|---|---|---|---|
-| MARZ | 7387.50 | 7387.50 | 8082.50 | 695.00 |
-| PHIL | 7121.50 | 7121.50 | 7919.50 | 798.00 |
-| ADAM B | 6189.00 | 6189.00 | 6848.00 | 659.00 |
-| PEDRO | 6393.00 | 6393.00 | 7057.00 | 664.00 |
-| PAT CLARK | 7217.00 | 7217.00 | 7782.00 | 565.00 |
-| SCOTTY | 5881.00 | 5881.00 | 6781.00 | 900.00 |
-| FUR | 6804.00 | 6804.00 | 7471.00 | 667.00 |
-| MEANY | 6546.50 | 6546.50 | 7139.50 | 593.00 |
+| MARZ | 8088.50 | 8088.50 | 8082.50 | -6.00 |
+| PHIL | 7984.50 | 7984.50 | 7975.50 | -9.00 |
+| ADAM B | 6861.00 | 6861.00 | 6848.00 | -13.00 |
+| PEDRO | 7063.00 | 7063.00 | 7057.00 | -6.00 |
+| PAT CLARK | 7807.00 | 7807.00 | 7804.00 | -3.00 |
+| SCOTTY | 6778.00 | 6778.00 | 6778.00 | 0.00 |
+| FUR | 7505.00 | 7505.00 | 7504.00 | -1.00 |
+| MEANY | 7178.50 | 7178.50 | 7165.50 | -13.00 |
 
 ## Flags
-- None
+- Game log is below entered scores for MARZ, PHIL, ADAM B, PEDRO, PAT CLARK, FUR, MEANY. IMPORTHTML may not have refreshed, or a score was typed wrong.
