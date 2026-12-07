@@ -1,10 +1,10 @@
 {
  "season": 2026,
  "season_label": "2026-27",
- "updated": "2026-12-07 15:16 UTC",
+ "updated": "2026-12-07 18:06 UTC",
  "weeks_entered": 10,
  "last_reg_week": 10,
- "verified_through": 0,
+ "verified_through": 10,
  "reg_season_weeks": 23,
  "playoff_weeks": [
   24,
@@ -31,14 +31,14 @@
   "FUR": "#8D5A2B",
   "MEANY": "#546E7A"
  },
- "recon_status": "CHECK",
+ "recon_status": "PASS",
  "recon": [
   {
    "team": "MARZ",
    "weekly_total": 8993.0,
    "game_log": 8988.0,
    "in_progress": -5.0,
-   "yahoo_official": null,
+   "yahoo_official": 8993.0,
    "state": "BEHIND"
   },
   {
@@ -46,7 +46,7 @@
    "weekly_total": 8660.5,
    "game_log": 8647.5,
    "in_progress": -13.0,
-   "yahoo_official": null,
+   "yahoo_official": 8660.5,
    "state": "BEHIND"
   },
   {
@@ -54,7 +54,7 @@
    "weekly_total": 7620.0,
    "game_log": 7606.0,
    "in_progress": -14.0,
-   "yahoo_official": null,
+   "yahoo_official": 7620.0,
    "state": "BEHIND"
   },
   {
@@ -62,7 +62,7 @@
    "weekly_total": 7769.0,
    "game_log": 7759.0,
    "in_progress": -10.0,
-   "yahoo_official": null,
+   "yahoo_official": 7769.0,
    "state": "BEHIND"
   },
   {
@@ -70,7 +70,7 @@
    "weekly_total": 9086.0,
    "game_log": 9082.0,
    "in_progress": -4.0,
-   "yahoo_official": null,
+   "yahoo_official": 9086.0,
    "state": "BEHIND"
   },
   {
@@ -78,7 +78,7 @@
    "weekly_total": 7687.5,
    "game_log": 7691.5,
    "in_progress": 4.0,
-   "yahoo_official": null,
+   "yahoo_official": 7687.5,
    "state": "AHEAD"
   },
   {
@@ -86,7 +86,7 @@
    "weekly_total": 8514.0,
    "game_log": 8511.0,
    "in_progress": -3.0,
-   "yahoo_official": null,
+   "yahoo_official": 8514.0,
    "state": "BEHIND"
   },
   {
@@ -94,13 +94,12 @@
    "weekly_total": 7911.5,
    "game_log": 7894.5,
    "in_progress": -17.0,
-   "yahoo_official": null,
+   "yahoo_official": 7911.5,
    "state": "BEHIND"
   }
  ],
  "flags": [
-  "Game log is below entered scores for MARZ, PHIL, ADAM B, PEDRO, PAT CLARK, FUR, MEANY. IMPORTHTML may not have refreshed, or a score was typed wrong.",
-  "Free For All scores don't tie to Yahoo's league stat totals (Data Pull tab) for any week. Check for a typo in a weekly score."
+  "Game log is below entered scores for MARZ, PHIL, ADAM B, PEDRO, PAT CLARK, FUR, MEANY. IMPORTHTML may not have refreshed, or a score was typed wrong."
  ],
  "standings": [
   {
