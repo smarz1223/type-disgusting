@@ -1,16 +1,34 @@
-# Type Disgusting Reconciliation: PASS
-Updated 2026-12-06 19:28 UTC | Weeks entered: 9 | Yahoo totals verified through week 9
+# Type Disgusting Reconciliation: CHECK
+Updated 2026-12-07 14:19 UTC | Weeks entered: 10 | Yahoo totals verified through week 0
 
 | Team | Free For All total | Yahoo official | Game log (daily) | Current week so far |
 |---|---|---|---|---|
-| MARZ | 8088.50 | 8088.50 | 8893.00 | 804.50 |
-| PHIL | 7984.50 | 7984.50 | 8586.50 | 602.00 |
-| ADAM B | 6861.00 | 6861.00 | 7542.00 | 681.00 |
-| PEDRO | 7063.00 | 7063.00 | 7672.00 | 609.00 |
-| PAT CLARK | 7807.00 | 7807.00 | 8846.00 | 1039.00 |
-| SCOTTY | 6778.00 | 6778.00 | 7582.50 | 804.50 |
-| FUR | 7505.00 | 7505.00 | 8375.00 | 870.00 |
-| MEANY | 7178.50 | 7178.50 | 7813.50 | 635.00 |
+| MARZ | 8993.00 | n/a | 0.00 | -8993.00 |
+| PHIL | 8660.50 | n/a | 0.00 | -8660.50 |
+| ADAM B | 7620.00 | n/a | 0.00 | -7620.00 |
+| PEDRO | 7769.00 | n/a | 0.00 | -7769.00 |
+| PAT CLARK | 9086.00 | n/a | 0.00 | -9086.00 |
+| SCOTTY | 7687.50 | n/a | 0.00 | -7687.50 |
+| FUR | 8514.00 | n/a | 0.00 | -8514.00 |
+| MEANY | 7911.50 | n/a | 0.00 | -7911.50 |
 
 ## Flags
-- None
+- SKATER PULL MARZ: columns not found ['+/-', 'A', 'G', 'GP', 'Name', 'PIM', 'PPP', 'SOG']
+- SKATER PULL MEANY: columns not found ['+/-', 'A', 'G', 'GP', 'Name', 'PIM', 'PPP', 'SOG']
+- SKATER PULL SCOTTY: columns not found ['+/-', 'A', 'G', 'GP', 'Name', 'PIM', 'PPP', 'SOG']
+- SKATER PULL PAT CLARK: columns not found ['+/-', 'A', 'G', 'GP', 'Name', 'PIM', 'PPP', 'SOG']
+- SKATER PULL PHIL: columns not found ['+/-', 'A', 'G', 'GP', 'Name', 'PIM', 'PPP', 'SOG']
+- SKATER PULL FUR: columns not found ['+/-', 'A', 'G', 'GP', 'Name', 'PIM', 'PPP', 'SOG']
+- SKATER PULL PEDRO: columns not found ['+/-', 'A', 'G', 'GP', 'Name', 'PIM', 'PPP', 'SOG']
+- SKATER PULL ADAM B: columns not found ['+/-', 'A', 'G', 'GP', 'Name', 'PIM', 'PPP', 'SOG']
+- GOALIE PULL MARZ: columns not found ['GA', 'GP', 'Name', 'SHO', 'SV', 'W']
+- GOALIE PULL MEANY: columns not found ['GA', 'GP', 'Name', 'SHO', 'SV', 'W']
+- GOALIE PULL SCOTTY: columns not found ['GA', 'GP', 'Name', 'SHO', 'SV', 'W']
+- GOALIE PULL PAT CLARK: columns not found ['GA', 'GP', 'Name', 'SHO', 'SV', 'W']
+- GOALIE PULL PHIL: columns not found ['GA', 'GP', 'Name', 'SHO', 'SV', 'W']
+- GOALIE PULL FUR: columns not found ['GA', 'GP', 'Name', 'SHO', 'SV', 'W']
+- GOALIE PULL PEDRO: columns not found ['GA', 'GP', 'Name', 'SHO', 'SV', 'W']
+- GOALIE PULL ADAM B: columns not found ['GA', 'GP', 'Name', 'SHO', 'SV', 'W']
+- No game log rows found for MARZ, PHIL, ADAM B, PEDRO, PAT CLARK, SCOTTY, FUR, MEANY
+- Game log is below entered scores for MARZ, PHIL, ADAM B, PEDRO, PAT CLARK, SCOTTY, FUR, MEANY. IMPORTHTML may not have refreshed, or a score was typed wrong.
+- Free For All scores don't tie to Yahoo's league stat totals (Data Pull tab) for any week. Check for a typo in a weekly score.
