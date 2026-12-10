@@ -1,10 +1,10 @@
 {
  "season": 2026,
  "season_label": "2026-27",
- "updated": "2026-12-08 22:34 UTC",
+ "updated": "2026-12-10 01:40 UTC",
  "weeks_entered": 10,
  "last_reg_week": 10,
- "verified_through": 10,
+ "verified_through": 0,
  "reg_season_weeks": 23,
  "playoff_weeks": [
   24,
@@ -31,62 +31,62 @@
   "FUR": "#8D5A2B",
   "MEANY": "#546E7A"
  },
- "recon_status": "PASS",
+ "recon_status": "CHECK",
  "recon": [
   {
    "team": "MARZ",
    "weekly_total": 8993.0,
-   "game_log": 8988.0,
-   "in_progress": -5.0,
-   "yahoo_official": 8993.0,
+   "game_log": 8216.0,
+   "in_progress": -777.0,
+   "yahoo_official": null,
    "state": "BEHIND"
   },
   {
    "team": "PHIL",
    "weekly_total": 8660.5,
-   "game_log": 8647.5,
-   "in_progress": -13.0,
-   "yahoo_official": 8660.5,
+   "game_log": 8644.5,
+   "in_progress": -16.0,
+   "yahoo_official": null,
    "state": "BEHIND"
   },
   {
    "team": "ADAM B",
    "weekly_total": 7620.0,
-   "game_log": 7606.0,
-   "in_progress": -14.0,
-   "yahoo_official": 7620.0,
+   "game_log": 6693.0,
+   "in_progress": -927.0,
+   "yahoo_official": null,
    "state": "BEHIND"
   },
   {
    "team": "PEDRO",
    "weekly_total": 7769.0,
-   "game_log": 7759.0,
-   "in_progress": -10.0,
-   "yahoo_official": 7769.0,
+   "game_log": 1358.0,
+   "in_progress": -6411.0,
+   "yahoo_official": null,
    "state": "BEHIND"
   },
   {
    "team": "PAT CLARK",
    "weekly_total": 9086.0,
-   "game_log": 9082.0,
-   "in_progress": -4.0,
-   "yahoo_official": 9086.0,
+   "game_log": 0.0,
+   "in_progress": -9086.0,
+   "yahoo_official": null,
    "state": "BEHIND"
   },
   {
    "team": "SCOTTY",
    "weekly_total": 7687.5,
-   "game_log": 7691.5,
-   "in_progress": 4.0,
-   "yahoo_official": 7687.5,
-   "state": "AHEAD"
+   "game_log": 0.0,
+   "in_progress": -7687.5,
+   "yahoo_official": null,
+   "state": "BEHIND"
   },
   {
    "team": "FUR",
    "weekly_total": 8514.0,
    "game_log": 8511.0,
    "in_progress": -3.0,
-   "yahoo_official": 8514.0,
+   "yahoo_official": null,
    "state": "BEHIND"
   },
   {
@@ -94,12 +94,21 @@
    "weekly_total": 7911.5,
    "game_log": 7894.5,
    "in_progress": -17.0,
-   "yahoo_official": 7911.5,
+   "yahoo_official": null,
    "state": "BEHIND"
   }
  ],
  "flags": [
-  "Game log is below entered scores for MARZ, PHIL, ADAM B, PEDRO, PAT CLARK, FUR, MEANY. IMPORTHTML may not have refreshed, or a score was typed wrong."
+  "SKATER PULL SCOTTY: columns not found ['+/-', 'A', 'G', 'GP', 'Name', 'PIM', 'PPP', 'SOG']",
+  "SKATER PULL PAT CLARK: columns not found ['+/-', 'A', 'G', 'GP', 'Name', 'PIM', 'PPP', 'SOG']",
+  "SKATER PULL PEDRO: columns not found ['+/-', 'A', 'G', 'GP', 'Name', 'PIM', 'PPP', 'SOG']",
+  "GOALIE PULL MARZ: columns not found ['GA', 'GP', 'Name', 'SHO', 'SV', 'W']",
+  "GOALIE PULL SCOTTY: columns not found ['GA', 'GP', 'Name', 'SHO', 'SV', 'W']",
+  "GOALIE PULL PAT CLARK: columns not found ['GA', 'GP', 'Name', 'SHO', 'SV', 'W']",
+  "GOALIE PULL ADAM B: columns not found ['GA', 'GP', 'Name', 'SHO', 'SV', 'W']",
+  "No game log rows found for PAT CLARK, SCOTTY",
+  "Game log is below entered scores for MARZ, PHIL, ADAM B, PEDRO, PAT CLARK, SCOTTY, FUR, MEANY. IMPORTHTML may not have refreshed, or a score was typed wrong.",
+  "Free For All scores don't tie to Yahoo's league stat totals (Data Pull tab) for any week. Check for a typo in a weekly score."
  ],
  "standings": [
   {
@@ -1300,37 +1309,37 @@
  "categories": {
   "MARZ": {
    "raw": {
-    "G": 127.0,
-    "A": 253.0,
-    "+/-": 88.0,
-    "PIM": 208.0,
-    "PPP": 140.0,
-    "SOG": 865.0,
-    "W": 30.0,
-    "GA": 155.0,
-    "SV": 1308.0,
-    "SHO": 3.0
+    "G": 134.0,
+    "A": 263.0,
+    "+/-": 108.0,
+    "PIM": 212.0,
+    "PPP": 144.0,
+    "SOG": 893.0,
+    "W": 0,
+    "GA": 0,
+    "SV": 0,
+    "SHO": 0
    },
    "pts": {
-    "G": 1905.0,
-    "A": 2530.0,
-    "+/-": 440.0,
-    "PIM": 520.0,
-    "PPP": 700.0,
-    "SOG": 1730.0,
-    "W": 600.0,
-    "GA": -775.0,
-    "SV": 1308.0,
-    "SHO": 30.0
+    "G": 2010.0,
+    "A": 2630.0,
+    "+/-": 540.0,
+    "PIM": 530.0,
+    "PPP": 720.0,
+    "SOG": 1786.0,
+    "W": 0.0,
+    "GA": 0.0,
+    "SV": 0.0,
+    "SHO": 0.0
    },
    "groups": {
-    "Skaters": 7825.0,
-    "Goalies": 1163.0
+    "Skaters": 8216.0,
+    "Goalies": 0.0
    },
-   "total": 8988.0,
+   "total": 8216.0,
    "gp": {
-    "Skaters": 389,
-    "Goalies": 57
+    "Skaters": 400,
+    "Goalies": 0
    }
   },
   "PHIL": {
@@ -1342,8 +1351,8 @@
     "PPP": 118.0,
     "SOG": 949.0,
     "W": 32.0,
-    "GA": 143.0,
-    "SV": 1367.0,
+    "GA": 149.0,
+    "SV": 1394.0,
     "SHO": 10.0
    },
    "pts": {
@@ -1354,158 +1363,158 @@
     "PPP": 590.0,
     "SOG": 1898.0,
     "W": 640.0,
-    "GA": -715.0,
-    "SV": 1367.0,
+    "GA": -745.0,
+    "SV": 1394.0,
     "SHO": 100.0
    },
    "groups": {
     "Skaters": 7255.5,
-    "Goalies": 1392.0
+    "Goalies": 1389.0
    },
-   "total": 8647.5,
+   "total": 8644.5,
    "gp": {
     "Skaters": 353,
-    "Goalies": 58
+    "Goalies": 59
    }
   },
   "ADAM B": {
    "raw": {
-    "G": 116.0,
-    "A": 201.0,
-    "+/-": 33.0,
-    "PIM": 142.0,
-    "PPP": 108.0,
-    "SOG": 882.0,
-    "W": 24.0,
-    "GA": 149.0,
-    "SV": 1277.0,
-    "SHO": 2.0
+    "G": 118.0,
+    "A": 205.0,
+    "+/-": 31.0,
+    "PIM": 144.0,
+    "PPP": 110.0,
+    "SOG": 904.0,
+    "W": 0,
+    "GA": 0,
+    "SV": 0,
+    "SHO": 0
    },
    "pts": {
-    "G": 1740.0,
-    "A": 2010.0,
-    "+/-": 165.0,
-    "PIM": 355.0,
-    "PPP": 540.0,
-    "SOG": 1764.0,
-    "W": 480.0,
-    "GA": -745.0,
-    "SV": 1277.0,
-    "SHO": 20.0
+    "G": 1770.0,
+    "A": 2050.0,
+    "+/-": 155.0,
+    "PIM": 360.0,
+    "PPP": 550.0,
+    "SOG": 1808.0,
+    "W": 0.0,
+    "GA": 0.0,
+    "SV": 0.0,
+    "SHO": 0.0
    },
    "groups": {
-    "Skaters": 6574.0,
-    "Goalies": 1032.0
+    "Skaters": 6693.0,
+    "Goalies": 0.0
    },
-   "total": 7606.0,
+   "total": 6693.0,
    "gp": {
-    "Skaters": 369,
-    "Goalies": 54
+    "Skaters": 378,
+    "Goalies": 0
    }
   },
   "PEDRO": {
    "raw": {
-    "G": 98.0,
-    "A": 204.0,
-    "+/-": 11.0,
-    "PIM": 222.0,
-    "PPP": 116.0,
-    "SOG": 892.0,
-    "W": 28.0,
-    "GA": 156.0,
-    "SV": 1465.0,
+    "G": 0,
+    "A": 0,
+    "+/-": 0,
+    "PIM": 0,
+    "PPP": 0,
+    "SOG": 0,
+    "W": 29.0,
+    "GA": 159.0,
+    "SV": 1543.0,
     "SHO": 3.0
    },
    "pts": {
-    "G": 1470.0,
-    "A": 2040.0,
-    "+/-": 55.0,
-    "PIM": 555.0,
-    "PPP": 580.0,
-    "SOG": 1784.0,
-    "W": 560.0,
-    "GA": -780.0,
-    "SV": 1465.0,
+    "G": 0.0,
+    "A": 0.0,
+    "+/-": 0.0,
+    "PIM": 0.0,
+    "PPP": 0.0,
+    "SOG": 0.0,
+    "W": 580.0,
+    "GA": -795.0,
+    "SV": 1543.0,
     "SHO": 30.0
    },
    "groups": {
-    "Skaters": 6484.0,
-    "Goalies": 1275.0
+    "Skaters": 0.0,
+    "Goalies": 1358.0
    },
-   "total": 7759.0,
+   "total": 1358.0,
    "gp": {
-    "Skaters": 386,
-    "Goalies": 57
+    "Skaters": 0,
+    "Goalies": 59
    }
   },
   "PAT CLARK": {
    "raw": {
-    "G": 155.0,
-    "A": 219.0,
-    "+/-": 52.0,
-    "PIM": 202.0,
-    "PPP": 121.0,
-    "SOG": 928.0,
-    "W": 36.0,
-    "GA": 132.0,
-    "SV": 1271.0,
-    "SHO": 1.0
+    "G": 0,
+    "A": 0,
+    "+/-": 0,
+    "PIM": 0,
+    "PPP": 0,
+    "SOG": 0,
+    "W": 0,
+    "GA": 0,
+    "SV": 0,
+    "SHO": 0
    },
    "pts": {
-    "G": 2325.0,
-    "A": 2190.0,
-    "+/-": 260.0,
-    "PIM": 505.0,
-    "PPP": 605.0,
-    "SOG": 1856.0,
-    "W": 720.0,
-    "GA": -660.0,
-    "SV": 1271.0,
-    "SHO": 10.0
+    "G": 0.0,
+    "A": 0.0,
+    "+/-": 0.0,
+    "PIM": 0.0,
+    "PPP": 0.0,
+    "SOG": 0.0,
+    "W": 0.0,
+    "GA": 0.0,
+    "SV": 0.0,
+    "SHO": 0.0
    },
    "groups": {
-    "Skaters": 7741.0,
-    "Goalies": 1341.0
+    "Skaters": 0.0,
+    "Goalies": 0.0
    },
-   "total": 9082.0,
+   "total": 0.0,
    "gp": {
-    "Skaters": 372,
-    "Goalies": 56
+    "Skaters": 0,
+    "Goalies": 0
    }
   },
   "SCOTTY": {
    "raw": {
-    "G": 112.0,
-    "A": 207.0,
-    "+/-": 48.0,
-    "PIM": 213.0,
-    "PPP": 93.0,
-    "SOG": 900.0,
-    "W": 26.0,
-    "GA": 145.0,
-    "SV": 1099.0,
-    "SHO": 1.0
+    "G": 0,
+    "A": 0,
+    "+/-": 0,
+    "PIM": 0,
+    "PPP": 0,
+    "SOG": 0,
+    "W": 0,
+    "GA": 0,
+    "SV": 0,
+    "SHO": 0
    },
    "pts": {
-    "G": 1680.0,
-    "A": 2070.0,
-    "+/-": 240.0,
-    "PIM": 532.5,
-    "PPP": 465.0,
-    "SOG": 1800.0,
-    "W": 520.0,
-    "GA": -725.0,
-    "SV": 1099.0,
-    "SHO": 10.0
+    "G": 0.0,
+    "A": 0.0,
+    "+/-": 0.0,
+    "PIM": 0.0,
+    "PPP": 0.0,
+    "SOG": 0.0,
+    "W": 0.0,
+    "GA": 0.0,
+    "SV": 0.0,
+    "SHO": 0.0
    },
    "groups": {
-    "Skaters": 6787.5,
-    "Goalies": 904.0
+    "Skaters": 0.0,
+    "Goalies": 0.0
    },
-   "total": 7691.5,
+   "total": 0.0,
    "gp": {
-    "Skaters": 350,
-    "Goalies": 49
+    "Skaters": 0,
+    "Goalies": 0
    }
   },
   "FUR": {
@@ -1609,34 +1618,34 @@
  },
  "positions": {
   "MARZ": {
-   "F": 5650.0,
-   "D": 2175.0,
-   "G": 1163.0
+   "F": 5891.0,
+   "D": 2325.0,
+   "G": 0.0
   },
   "PHIL": {
    "F": 5074.0,
    "D": 2181.5,
-   "G": 1392.0
+   "G": 1389.0
   },
   "ADAM B": {
-   "F": 4678.0,
-   "D": 1896.0,
-   "G": 1032.0
+   "F": 4770.0,
+   "D": 1923.0,
+   "G": 0.0
   },
   "PEDRO": {
-   "F": 4174.0,
-   "D": 2310.0,
-   "G": 1275.0
+   "F": 0.0,
+   "D": 0.0,
+   "G": 1358.0
   },
   "PAT CLARK": {
-   "F": 6079.5,
-   "D": 1661.5,
-   "G": 1341.0
+   "F": 0.0,
+   "D": 0.0,
+   "G": 0.0
   },
   "SCOTTY": {
-   "F": 5085.5,
-   "D": 1702.0,
-   "G": 904.0
+   "F": 0.0,
+   "D": 0.0,
+   "G": 0.0
   },
   "FUR": {
    "F": 5411.0,
@@ -1656,50 +1665,24 @@
    "team": "EDM",
    "pos": "F",
    "elig": "C",
-   "gp": 32,
-   "points": 1284.0,
-   "fpg": 40.12,
+   "gp": 33,
+   "points": 1308.0,
+   "fpg": 39.64,
    "stats": {
-    "G": 18.0,
+    "G": 19.0,
     "A": 51.0,
-    "+/-": 32.0,
+    "+/-": 33.0,
     "PIM": 14.0,
     "PPP": 27.0,
-    "SOG": 87.0
+    "SOG": 89.0
    },
    "pts_by_cat": {
-    "G": 270.0,
+    "G": 285.0,
     "A": 510.0,
-    "+/-": 160.0,
+    "+/-": 165.0,
     "PIM": 35.0,
     "PPP": 135.0,
-    "SOG": 174.0
-   }
-  },
-  {
-   "owner": "PAT CLARK",
-   "player": "Leon Draisaitl",
-   "team": "EDM",
-   "pos": "F",
-   "elig": "C,LW,RW",
-   "gp": 32,
-   "points": 1177.0,
-   "fpg": 36.78,
-   "stats": {
-    "G": 28.0,
-    "A": 28.0,
-    "+/-": 26.0,
-    "PIM": 12.0,
-    "PPP": 17.0,
-    "SOG": 116.0
-   },
-   "pts_by_cat": {
-    "G": 420.0,
-    "A": 280.0,
-    "+/-": 130.0,
-    "PIM": 30.0,
-    "PPP": 85.0,
-    "SOG": 232.0
+    "SOG": 178.0
    }
   },
   {
@@ -1734,24 +1717,24 @@
    "team": "EDM",
    "pos": "D",
    "elig": "D",
-   "gp": 32,
-   "points": 966.0,
-   "fpg": 30.19,
+   "gp": 33,
+   "points": 987.0,
+   "fpg": 29.91,
    "stats": {
     "G": 13.0,
     "A": 36.0,
-    "+/-": 28.0,
-    "PIM": 12.0,
+    "+/-": 30.0,
+    "PIM": 14.0,
     "PPP": 17.0,
-    "SOG": 78.0
+    "SOG": 81.0
    },
    "pts_by_cat": {
     "G": 195.0,
     "A": 360.0,
-    "+/-": 140.0,
-    "PIM": 30.0,
+    "+/-": 150.0,
+    "PIM": 35.0,
     "PPP": 85.0,
-    "SOG": 156.0
+    "SOG": 162.0
    }
   },
   {
@@ -1781,55 +1764,29 @@
    }
   },
   {
-   "owner": "SCOTTY",
-   "player": "Jack Hughes",
-   "team": "NJ",
+   "owner": "MARZ",
+   "player": "Sebastian Aho",
+   "team": "CAR",
    "pos": "F",
-   "elig": "C,LW",
-   "gp": 29,
-   "points": 852.0,
-   "fpg": 29.38,
-   "stats": {
-    "G": 15.0,
-    "A": 25.0,
-    "+/-": 20.0,
-    "PIM": 4.0,
-    "PPP": 9.0,
-    "SOG": 111.0
-   },
-   "pts_by_cat": {
-    "G": 225.0,
-    "A": 250.0,
-    "+/-": 100.0,
-    "PIM": 10.0,
-    "PPP": 45.0,
-    "SOG": 222.0
-   }
-  },
-  {
-   "owner": "PAT CLARK",
-   "player": "Cutter Gauthier",
-   "team": "ANA",
-   "pos": "F",
-   "elig": "C,LW,RW",
+   "elig": "C",
    "gp": 30,
-   "points": 847.0,
-   "fpg": 28.23,
+   "points": 849.0,
+   "fpg": 28.3,
    "stats": {
-    "G": 25.0,
-    "A": 12.0,
-    "+/-": -4.0,
-    "PIM": 8.0,
-    "PPP": 20.0,
-    "SOG": 126.0
+    "G": 16.0,
+    "A": 25.0,
+    "+/-": 16.0,
+    "PIM": 16.0,
+    "PPP": 15.0,
+    "SOG": 82.0
    },
    "pts_by_cat": {
-    "G": 375.0,
-    "A": 120.0,
-    "+/-": -20.0,
-    "PIM": 20.0,
-    "PPP": 100.0,
-    "SOG": 252.0
+    "G": 240.0,
+    "A": 250.0,
+    "+/-": 80.0,
+    "PIM": 40.0,
+    "PPP": 75.0,
+    "SOG": 164.0
    }
   },
   {
@@ -1859,32 +1816,6 @@
    }
   },
   {
-   "owner": "PEDRO",
-   "player": "Macklin Celebrini",
-   "team": "SJ",
-   "pos": "F",
-   "elig": "C",
-   "gp": 30,
-   "points": 814.0,
-   "fpg": 27.13,
-   "stats": {
-    "G": 14.0,
-    "A": 26.0,
-    "+/-": -5.0,
-    "PIM": 22.0,
-    "PPP": 16.0,
-    "SOG": 117.0
-   },
-   "pts_by_cat": {
-    "G": 210.0,
-    "A": 260.0,
-    "+/-": -25.0,
-    "PIM": 55.0,
-    "PPP": 80.0,
-    "SOG": 234.0
-   }
-  },
-  {
    "owner": "FUR",
    "player": "Jason Robertson",
    "team": "DAL",
@@ -1908,58 +1839,6 @@
     "PIM": 30.0,
     "PPP": 55.0,
     "SOG": 192.0
-   }
-  },
-  {
-   "owner": "MARZ",
-   "player": "Sebastian Aho",
-   "team": "CAR",
-   "pos": "F",
-   "elig": "C",
-   "gp": 29,
-   "points": 793.0,
-   "fpg": 27.34,
-   "stats": {
-    "G": 15.0,
-    "A": 23.0,
-    "+/-": 14.0,
-    "PIM": 16.0,
-    "PPP": 14.0,
-    "SOG": 79.0
-   },
-   "pts_by_cat": {
-    "G": 225.0,
-    "A": 230.0,
-    "+/-": 70.0,
-    "PIM": 40.0,
-    "PPP": 70.0,
-    "SOG": 158.0
-   }
-  },
-  {
-   "owner": "PAT CLARK",
-   "player": "Auston Matthews",
-   "team": "TOR",
-   "pos": "F",
-   "elig": "C",
-   "gp": 30,
-   "points": 770.0,
-   "fpg": 25.67,
-   "stats": {
-    "G": 15.0,
-    "A": 22.0,
-    "+/-": 11.0,
-    "PIM": 8.0,
-    "PPP": 14.0,
-    "SOG": 90.0
-   },
-   "pts_by_cat": {
-    "G": 225.0,
-    "A": 220.0,
-    "+/-": 55.0,
-    "PIM": 20.0,
-    "PPP": 70.0,
-    "SOG": 180.0
    }
   },
   {
@@ -1989,32 +1868,6 @@
    }
   },
   {
-   "owner": "PAT CLARK",
-   "player": "Mikko Rantanen",
-   "team": "DAL",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 28,
-   "points": 744.0,
-   "fpg": 26.57,
-   "stats": {
-    "G": 15.0,
-    "A": 22.0,
-    "+/-": 13.0,
-    "PIM": 20.0,
-    "PPP": 12.0,
-    "SOG": 62.0
-   },
-   "pts_by_cat": {
-    "G": 225.0,
-    "A": 220.0,
-    "+/-": 65.0,
-    "PIM": 50.0,
-    "PPP": 60.0,
-    "SOG": 124.0
-   }
-  },
-  {
    "owner": "ADAM B",
    "player": "Tage Thompson",
    "team": "BUF",
@@ -2038,32 +1891,6 @@
     "PIM": 30.0,
     "PPP": 45.0,
     "SOG": 210.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Jack Eichel",
-   "team": "VGK",
-   "pos": "F",
-   "elig": "C",
-   "gp": 31,
-   "points": 715.0,
-   "fpg": 23.06,
-   "stats": {
-    "G": 13.0,
-    "A": 26.0,
-    "+/-": -3.0,
-    "PIM": 2.0,
-    "PPP": 18.0,
-    "SOG": 90.0
-   },
-   "pts_by_cat": {
-    "G": 195.0,
-    "A": 260.0,
-    "+/-": -15.0,
-    "PIM": 5.0,
-    "PPP": 90.0,
-    "SOG": 180.0
    }
   },
   {
@@ -2093,29 +1920,29 @@
    }
   },
   {
-   "owner": "SCOTTY",
-   "player": "Filip Forsberg",
-   "team": "NSH",
+   "owner": "MARZ",
+   "player": "Andrei Svechnikov",
+   "team": "CAR",
    "pos": "F",
-   "elig": "LW",
-   "gp": 28,
-   "points": 679.0,
-   "fpg": 24.25,
+   "elig": "LW,RW",
+   "gp": 27,
+   "points": 664.5,
+   "fpg": 24.61,
    "stats": {
-    "G": 12.0,
-    "A": 22.0,
-    "+/-": 7.0,
-    "PIM": 10.0,
-    "PPP": 13.0,
-    "SOG": 77.0
+    "G": 14.0,
+    "A": 11.0,
+    "+/-": 15.0,
+    "PIM": 23.0,
+    "PPP": 10.0,
+    "SOG": 81.0
    },
    "pts_by_cat": {
-    "G": 180.0,
-    "A": 220.0,
-    "+/-": 35.0,
-    "PIM": 25.0,
-    "PPP": 65.0,
-    "SOG": 154.0
+    "G": 210.0,
+    "A": 110.0,
+    "+/-": 75.0,
+    "PIM": 57.5,
+    "PPP": 50.0,
+    "SOG": 162.0
    }
   },
   {
@@ -2171,28 +1998,6 @@
    }
   },
   {
-   "owner": "PAT CLARK",
-   "player": "Jesper Wallstedt",
-   "team": "MIN",
-   "pos": "G",
-   "elig": "G",
-   "gp": 25,
-   "points": 647.0,
-   "fpg": 25.88,
-   "stats": {
-    "W": 17.0,
-    "GA": 57.0,
-    "SV": 592.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 340.0,
-    "GA": -285.0,
-    "SV": 592.0,
-    "SHO": 0.0
-   }
-  },
-  {
    "owner": "MEANY",
    "player": "Nikita Kucherov",
    "team": "TB",
@@ -2245,32 +2050,6 @@
    }
   },
   {
-   "owner": "SCOTTY",
-   "player": "David Pastrnak",
-   "team": "BOS",
-   "pos": "F",
-   "elig": "RW",
-   "gp": 25,
-   "points": 641.0,
-   "fpg": 25.64,
-   "stats": {
-    "G": 11.0,
-    "A": 21.0,
-    "+/-": 2.0,
-    "PIM": 8.0,
-    "PPP": 12.0,
-    "SOG": 88.0
-   },
-   "pts_by_cat": {
-    "G": 165.0,
-    "A": 210.0,
-    "+/-": 10.0,
-    "PIM": 20.0,
-    "PPP": 60.0,
-    "SOG": 176.0
-   }
-  },
-  {
    "owner": "FUR",
    "player": "Beckett Sennecke",
    "team": "ANA",
@@ -2298,28 +2077,28 @@
   },
   {
    "owner": "MARZ",
-   "player": "Andrei Svechnikov",
-   "team": "CAR",
+   "player": "Jake Guentzel",
+   "team": "TB",
    "pos": "F",
    "elig": "LW,RW",
-   "gp": 26,
-   "points": 627.5,
-   "fpg": 24.13,
+   "gp": 25,
+   "points": 602.0,
+   "fpg": 24.08,
    "stats": {
-    "G": 13.0,
-    "A": 11.0,
-    "+/-": 13.0,
-    "PIM": 23.0,
-    "PPP": 10.0,
-    "SOG": 75.0
+    "G": 12.0,
+    "A": 17.0,
+    "+/-": 12.0,
+    "PIM": 6.0,
+    "PPP": 9.0,
+    "SOG": 66.0
    },
    "pts_by_cat": {
-    "G": 195.0,
-    "A": 110.0,
-    "+/-": 65.0,
-    "PIM": 57.5,
-    "PPP": 50.0,
-    "SOG": 150.0
+    "G": 180.0,
+    "A": 170.0,
+    "+/-": 60.0,
+    "PIM": 15.0,
+    "PPP": 45.0,
+    "SOG": 132.0
    }
   },
   {
@@ -2375,6 +2154,32 @@
    }
   },
   {
+   "owner": "ADAM B",
+   "player": "Zach Werenski",
+   "team": "CBJ",
+   "pos": "D",
+   "elig": "D",
+   "gp": 28,
+   "points": 587.0,
+   "fpg": 20.96,
+   "stats": {
+    "G": 7.0,
+    "A": 19.0,
+    "+/-": 14.0,
+    "PIM": 4.0,
+    "PPP": 6.0,
+    "SOG": 91.0
+   },
+   "pts_by_cat": {
+    "G": 105.0,
+    "A": 190.0,
+    "+/-": 70.0,
+    "PIM": 10.0,
+    "PPP": 30.0,
+    "SOG": 182.0
+   }
+  },
+  {
    "owner": "MEANY",
    "player": "Martin Necas",
    "team": "COL",
@@ -2398,32 +2203,6 @@
     "PIM": 20.0,
     "PPP": 35.0,
     "SOG": 108.0
-   }
-  },
-  {
-   "owner": "MARZ",
-   "player": "Jake Guentzel",
-   "team": "TB",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 24,
-   "points": 576.0,
-   "fpg": 24.0,
-   "stats": {
-    "G": 12.0,
-    "A": 16.0,
-    "+/-": 10.0,
-    "PIM": 6.0,
-    "PPP": 9.0,
-    "SOG": 63.0
-   },
-   "pts_by_cat": {
-    "G": 180.0,
-    "A": 160.0,
-    "+/-": 50.0,
-    "PIM": 15.0,
-    "PPP": 45.0,
-    "SOG": 126.0
    }
   },
   {
@@ -2501,81 +2280,25 @@
    }
   },
   {
-   "owner": "PAT CLARK",
-   "player": "Sam Reinhart",
-   "team": "FLA",
-   "pos": "F",
-   "elig": "C,RW",
-   "gp": 25,
-   "points": 556.0,
-   "fpg": 22.24,
+   "owner": "PEDRO",
+   "player": "Ilya Sorokin",
+   "team": "NYI",
+   "pos": "G",
+   "elig": "G",
+   "gp": 21,
+   "points": 554.0,
+   "fpg": 26.38,
    "stats": {
-    "G": 12.0,
-    "A": 12.0,
-    "+/-": 9.0,
-    "PIM": 8.0,
-    "PPP": 9.0,
-    "SOG": 73.0
+    "W": 12.0,
+    "GA": 50.0,
+    "SV": 554.0,
+    "SHO": 1.0
    },
    "pts_by_cat": {
-    "G": 180.0,
-    "A": 120.0,
-    "+/-": 45.0,
-    "PIM": 20.0,
-    "PPP": 45.0,
-    "SOG": 146.0
-   }
-  },
-  {
-   "owner": "PAT CLARK",
-   "player": "Cole Hutson",
-   "team": "WSH",
-   "pos": "D",
-   "elig": "D",
-   "gp": 27,
-   "points": 556.0,
-   "fpg": 20.59,
-   "stats": {
-    "G": 10.0,
-    "A": 16.0,
-    "+/-": 4.0,
-    "PIM": 18.0,
-    "PPP": 11.0,
-    "SOG": 63.0
-   },
-   "pts_by_cat": {
-    "G": 150.0,
-    "A": 160.0,
-    "+/-": 20.0,
-    "PIM": 45.0,
-    "PPP": 55.0,
-    "SOG": 126.0
-   }
-  },
-  {
-   "owner": "ADAM B",
-   "player": "Zach Werenski",
-   "team": "CBJ",
-   "pos": "D",
-   "elig": "D",
-   "gp": 27,
-   "points": 555.0,
-   "fpg": 20.56,
-   "stats": {
-    "G": 6.0,
-    "A": 19.0,
-    "+/-": 13.0,
-    "PIM": 4.0,
-    "PPP": 6.0,
-    "SOG": 85.0
-   },
-   "pts_by_cat": {
-    "G": 90.0,
-    "A": 190.0,
-    "+/-": 65.0,
-    "PIM": 10.0,
-    "PPP": 30.0,
-    "SOG": 170.0
+    "W": 240.0,
+    "GA": -250.0,
+    "SV": 554.0,
+    "SHO": 10.0
    }
   },
   {
@@ -2631,29 +2354,29 @@
    }
   },
   {
-   "owner": "PAT CLARK",
-   "player": "Brandon Montour",
-   "team": "SEA",
+   "owner": "MARZ",
+   "player": "Shayne Gostisbehere",
+   "team": "CAR",
    "pos": "D",
    "elig": "D",
-   "gp": 27,
-   "points": 546.5,
-   "fpg": 20.24,
+   "gp": 30,
+   "points": 540.0,
+   "fpg": 18.0,
    "stats": {
-    "G": 8.0,
-    "A": 16.0,
-    "+/-": 5.0,
-    "PIM": 49.0,
-    "PPP": 3.0,
-    "SOG": 52.0
+    "G": 4.0,
+    "A": 20.0,
+    "+/-": 17.0,
+    "PIM": 8.0,
+    "PPP": 13.0,
+    "SOG": 55.0
    },
    "pts_by_cat": {
-    "G": 120.0,
-    "A": 160.0,
-    "+/-": 25.0,
-    "PIM": 122.5,
-    "PPP": 15.0,
-    "SOG": 104.0
+    "G": 60.0,
+    "A": 200.0,
+    "+/-": 85.0,
+    "PIM": 20.0,
+    "PPP": 65.0,
+    "SOG": 110.0
    }
   },
   {
@@ -2662,68 +2385,24 @@
    "team": "COL",
    "pos": "D",
    "elig": "D",
-   "gp": 27,
-   "points": 546.0,
-   "fpg": 20.22,
+   "gp": 29,
+   "points": 537.0,
+   "fpg": 18.52,
    "stats": {
     "G": 10.0,
     "A": 12.0,
-    "+/-": 23.0,
+    "+/-": 20.0,
     "PIM": 10.0,
     "PPP": 6.0,
-    "SOG": 53.0
+    "SOG": 56.0
    },
    "pts_by_cat": {
     "G": 150.0,
     "A": 120.0,
-    "+/-": 115.0,
+    "+/-": 100.0,
     "PIM": 25.0,
     "PPP": 30.0,
-    "SOG": 106.0
-   }
-  },
-  {
-   "owner": "ADAM B",
-   "player": "Mackenzie Blackwood",
-   "team": "COL",
-   "pos": "G",
-   "elig": "G",
-   "gp": 19,
-   "points": 525.0,
-   "fpg": 27.63,
-   "stats": {
-    "W": 14.0,
-    "GA": 45.0,
-    "SV": 450.0,
-    "SHO": 2.0
-   },
-   "pts_by_cat": {
-    "W": 280.0,
-    "GA": -225.0,
-    "SV": 450.0,
-    "SHO": 20.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Ilya Sorokin",
-   "team": "NYI",
-   "pos": "G",
-   "elig": "G",
-   "gp": 20,
-   "points": 524.0,
-   "fpg": 26.2,
-   "stats": {
-    "W": 12.0,
-    "GA": 49.0,
-    "SV": 519.0,
-    "SHO": 1.0
-   },
-   "pts_by_cat": {
-    "W": 240.0,
-    "GA": -245.0,
-    "SV": 519.0,
-    "SHO": 10.0
+    "SOG": 112.0
    }
   },
   {
@@ -2750,32 +2429,6 @@
     "PIM": 35.0,
     "PPP": 60.0,
     "SOG": 136.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Brandon Hagel",
-   "team": "TB",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 22,
-   "points": 518.0,
-   "fpg": 23.55,
-   "stats": {
-    "G": 13.0,
-    "A": 12.0,
-    "+/-": 0.0,
-    "PIM": 6.0,
-    "PPP": 4.0,
-    "SOG": 84.0
-   },
-   "pts_by_cat": {
-    "G": 195.0,
-    "A": 120.0,
-    "+/-": 0.0,
-    "PIM": 15.0,
-    "PPP": 20.0,
-    "SOG": 168.0
    }
   },
   {
@@ -2828,32 +2481,6 @@
     "PIM": 35.0,
     "PPP": 45.0,
     "SOG": 102.0
-   }
-  },
-  {
-   "owner": "MARZ",
-   "player": "Shayne Gostisbehere",
-   "team": "CAR",
-   "pos": "D",
-   "elig": "D",
-   "gp": 29,
-   "points": 509.0,
-   "fpg": 17.55,
-   "stats": {
-    "G": 4.0,
-    "A": 19.0,
-    "+/-": 15.0,
-    "PIM": 8.0,
-    "PPP": 12.0,
-    "SOG": 52.0
-   },
-   "pts_by_cat": {
-    "G": 60.0,
-    "A": 190.0,
-    "+/-": 75.0,
-    "PIM": 20.0,
-    "PPP": 60.0,
-    "SOG": 104.0
    }
   },
   {
@@ -2914,46 +2541,20 @@
    "team": "NSH",
    "pos": "G",
    "elig": "G",
-   "gp": 20,
-   "points": 497.0,
-   "fpg": 24.85,
+   "gp": 21,
+   "points": 494.0,
+   "fpg": 23.52,
    "stats": {
     "W": 9.0,
-    "GA": 46.0,
-    "SV": 527.0,
+    "GA": 52.0,
+    "SV": 554.0,
     "SHO": 2.0
    },
    "pts_by_cat": {
     "W": 180.0,
-    "GA": -230.0,
-    "SV": 527.0,
+    "GA": -260.0,
+    "SV": 554.0,
     "SHO": 20.0
-   }
-  },
-  {
-   "owner": "PAT CLARK",
-   "player": "J.T. Miller",
-   "team": "NYR",
-   "pos": "F",
-   "elig": "C,LW,RW",
-   "gp": 23,
-   "points": 495.5,
-   "fpg": 21.54,
-   "stats": {
-    "G": 7.0,
-    "A": 16.0,
-    "+/-": 4.0,
-    "PIM": 31.0,
-    "PPP": 7.0,
-    "SOG": 49.0
-   },
-   "pts_by_cat": {
-    "G": 105.0,
-    "A": 160.0,
-    "+/-": 20.0,
-    "PIM": 77.5,
-    "PPP": 35.0,
-    "SOG": 98.0
    }
   },
   {
@@ -3005,32 +2606,6 @@
    }
   },
   {
-   "owner": "PEDRO",
-   "player": "Adam Fox",
-   "team": "NYR",
-   "pos": "D",
-   "elig": "D",
-   "gp": 28,
-   "points": 492.0,
-   "fpg": 17.57,
-   "stats": {
-    "G": 2.0,
-    "A": 28.0,
-    "+/-": 2.0,
-    "PIM": 12.0,
-    "PPP": 12.0,
-    "SOG": 41.0
-   },
-   "pts_by_cat": {
-    "G": 30.0,
-    "A": 280.0,
-    "+/-": 10.0,
-    "PIM": 30.0,
-    "PPP": 60.0,
-    "SOG": 82.0
-   }
-  },
-  {
    "owner": "FUR",
    "player": "Jackson LaCombe",
    "team": "ANA",
@@ -3057,29 +2632,29 @@
    }
   },
   {
-   "owner": "SCOTTY",
-   "player": "Steven Stamkos",
-   "team": "NSH",
+   "owner": "ADAM B",
+   "player": "Tomas Hertl",
+   "team": "VGK",
    "pos": "F",
-   "elig": "C,LW,RW",
-   "gp": 21,
+   "elig": "C,LW",
+   "gp": 27,
    "points": 488.0,
-   "fpg": 23.24,
+   "fpg": 18.07,
    "stats": {
-    "G": 14.0,
-    "A": 12.0,
-    "+/-": -5.0,
-    "PIM": 8.0,
+    "G": 9.0,
+    "A": 13.0,
+    "+/-": 1.0,
+    "PIM": 10.0,
     "PPP": 11.0,
-    "SOG": 54.0
+    "SOG": 69.0
    },
    "pts_by_cat": {
-    "G": 210.0,
-    "A": 120.0,
-    "+/-": -25.0,
-    "PIM": 20.0,
+    "G": 135.0,
+    "A": 130.0,
+    "+/-": 5.0,
+    "PIM": 25.0,
     "PPP": 55.0,
-    "SOG": 108.0
+    "SOG": 138.0
    }
   },
   {
@@ -3106,110 +2681,6 @@
     "PIM": 72.5,
     "PPP": 10.0,
     "SOG": 184.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Cole Caufield",
-   "team": "MTL",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 31,
-   "points": 483.0,
-   "fpg": 15.58,
-   "stats": {
-    "G": 12.0,
-    "A": 9.0,
-    "+/-": -2.0,
-    "PIM": 10.0,
-    "PPP": 4.0,
-    "SOG": 89.0
-   },
-   "pts_by_cat": {
-    "G": 180.0,
-    "A": 90.0,
-    "+/-": -10.0,
-    "PIM": 25.0,
-    "PPP": 20.0,
-    "SOG": 178.0
-   }
-  },
-  {
-   "owner": "ADAM B",
-   "player": "Tomas Hertl",
-   "team": "VGK",
-   "pos": "F",
-   "elig": "C,LW",
-   "gp": 26,
-   "points": 474.0,
-   "fpg": 18.23,
-   "stats": {
-    "G": 9.0,
-    "A": 13.0,
-    "+/-": 0.0,
-    "PIM": 8.0,
-    "PPP": 11.0,
-    "SOG": 67.0
-   },
-   "pts_by_cat": {
-    "G": 135.0,
-    "A": 130.0,
-    "+/-": 0.0,
-    "PIM": 20.0,
-    "PPP": 55.0,
-    "SOG": 134.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "William Nylander",
-   "team": "TOR",
-   "pos": "F",
-   "elig": "C,RW",
-   "gp": 30,
-   "points": 473.0,
-   "fpg": 15.77,
-   "stats": {
-    "G": 11.0,
-    "A": 14.0,
-    "+/-": -7.0,
-    "PIM": 4.0,
-    "PPP": 9.0,
-    "SOG": 74.0
-   },
-   "pts_by_cat": {
-    "G": 165.0,
-    "A": 140.0,
-    "+/-": -35.0,
-    "PIM": 10.0,
-    "PPP": 45.0,
-    "SOG": 148.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Mattias Ekholm",
-   "team": "EDM",
-   "pos": "D",
-   "elig": "D",
-   "gp": 29,
-   "points": 473.0,
-   "fpg": 16.31,
-   "stats": {
-    "G": 4.0,
-    "A": 11.0,
-    "+/-": 27.0,
-    "PIM": 36.0,
-    "PPP": 0.0,
-    "SOG": 39.0
-   },
-   "pts_by_cat": {
-    "G": 60.0,
-    "A": 110.0,
-    "+/-": 135.0,
-    "PIM": 90.0,
-    "PPP": 0.0,
-    "SOG": 78.0
    }
   },
   {
@@ -3240,54 +2711,24 @@
   },
   {
    "owner": "PEDRO",
-   "player": "Rasmus Dahlin",
-   "team": "BUF",
-   "pos": "D",
-   "elig": "D",
-   "gp": 26,
-   "points": 465.0,
-   "fpg": 17.88,
+   "player": "Joel Hofer",
+   "team": "STL",
+   "pos": "G",
+   "elig": "G",
+   "gp": 16,
+   "points": 464.0,
+   "fpg": 29.0,
    "stats": {
-    "G": 7.0,
-    "A": 14.0,
-    "+/-": 2.0,
-    "PIM": 16.0,
-    "PPP": 10.0,
-    "SOG": 60.0
+    "W": 9.0,
+    "GA": 39.0,
+    "SV": 459.0,
+    "SHO": 2.0
    },
    "pts_by_cat": {
-    "G": 105.0,
-    "A": 140.0,
-    "+/-": 10.0,
-    "PIM": 40.0,
-    "PPP": 50.0,
-    "SOG": 120.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Alexis Lafreni\u00e8re",
-   "team": "NYR",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 24,
-   "points": 463.0,
-   "fpg": 19.29,
-   "stats": {
-    "G": 8.0,
-    "A": 16.0,
-    "+/-": 2.0,
-    "PIM": 14.0,
-    "PPP": 8.0,
-    "SOG": 49.0
-   },
-   "pts_by_cat": {
-    "G": 120.0,
-    "A": 160.0,
-    "+/-": 10.0,
-    "PIM": 35.0,
-    "PPP": 40.0,
-    "SOG": 98.0
+    "W": 180.0,
+    "GA": -195.0,
+    "SV": 459.0,
+    "SHO": 20.0
    }
   },
   {
@@ -3317,73 +2758,55 @@
    }
   },
   {
-   "owner": "PAT CLARK",
-   "player": "Andrei Vasilevskiy",
-   "team": "TB",
-   "pos": "G",
-   "elig": "G",
-   "gp": 19,
-   "points": 454.0,
-   "fpg": 23.89,
-   "stats": {
-    "W": 13.0,
-    "GA": 45.0,
-    "SV": 419.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 260.0,
-    "GA": -225.0,
-    "SV": 419.0,
-    "SHO": 0.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Nikolaj Ehlers",
-   "team": "CAR",
+   "owner": "ADAM B",
+   "player": "Nick Suzuki",
+   "team": "MTL",
    "pos": "F",
-   "elig": "LW",
-   "gp": 22,
-   "points": 446.0,
-   "fpg": 20.27,
+   "elig": "C",
+   "gp": 25,
+   "points": 454.0,
+   "fpg": 18.16,
    "stats": {
-    "G": 6.0,
-    "A": 15.0,
-    "+/-": 10.0,
-    "PIM": 0.0,
-    "PPP": 10.0,
-    "SOG": 53.0
+    "G": 11.0,
+    "A": 11.0,
+    "+/-": 0.0,
+    "PIM": 4.0,
+    "PPP": 7.0,
+    "SOG": 67.0
    },
    "pts_by_cat": {
-    "G": 90.0,
-    "A": 150.0,
-    "+/-": 50.0,
-    "PIM": 0.0,
-    "PPP": 50.0,
-    "SOG": 106.0
+    "G": 165.0,
+    "A": 110.0,
+    "+/-": 0.0,
+    "PIM": 10.0,
+    "PPP": 35.0,
+    "SOG": 134.0
    }
   },
   {
    "owner": "MARZ",
-   "player": "Jeremy Swayman",
-   "team": "BOS",
-   "pos": "G",
-   "elig": "G",
-   "gp": 20,
+   "player": "Luke Hughes",
+   "team": "NJ",
+   "pos": "D",
+   "elig": "D",
+   "gp": 23,
    "points": 435.0,
-   "fpg": 21.75,
+   "fpg": 18.91,
    "stats": {
-    "W": 11.0,
-    "GA": 54.0,
-    "SV": 475.0,
-    "SHO": 1.0
+    "G": 8.0,
+    "A": 9.0,
+    "+/-": 22.0,
+    "PIM": 4.0,
+    "PPP": 3.0,
+    "SOG": 45.0
    },
    "pts_by_cat": {
-    "W": 220.0,
-    "GA": -270.0,
-    "SV": 475.0,
-    "SHO": 10.0
+    "G": 120.0,
+    "A": 90.0,
+    "+/-": 110.0,
+    "PIM": 10.0,
+    "PPP": 15.0,
+    "SOG": 90.0
    }
   },
   {
@@ -3439,84 +2862,6 @@
    }
   },
   {
-   "owner": "SCOTTY",
-   "player": "Alex Tuch",
-   "team": "WSH",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 20,
-   "points": 425.0,
-   "fpg": 21.25,
-   "stats": {
-    "G": 13.0,
-    "A": 6.0,
-    "+/-": 9.0,
-    "PIM": 4.0,
-    "PPP": 3.0,
-    "SOG": 50.0
-   },
-   "pts_by_cat": {
-    "G": 195.0,
-    "A": 60.0,
-    "+/-": 45.0,
-    "PIM": 10.0,
-    "PPP": 15.0,
-    "SOG": 100.0
-   }
-  },
-  {
-   "owner": "PAT CLARK",
-   "player": "Evgeni Malkin",
-   "team": "PIT",
-   "pos": "F",
-   "elig": "C,LW,RW",
-   "gp": 22,
-   "points": 424.0,
-   "fpg": 19.27,
-   "stats": {
-    "G": 9.0,
-    "A": 14.0,
-    "+/-": -3.0,
-    "PIM": 10.0,
-    "PPP": 7.0,
-    "SOG": 52.0
-   },
-   "pts_by_cat": {
-    "G": 135.0,
-    "A": 140.0,
-    "+/-": -15.0,
-    "PIM": 25.0,
-    "PPP": 35.0,
-    "SOG": 104.0
-   }
-  },
-  {
-   "owner": "ADAM B",
-   "player": "Nick Suzuki",
-   "team": "MTL",
-   "pos": "F",
-   "elig": "C",
-   "gp": 24,
-   "points": 423.0,
-   "fpg": 17.62,
-   "stats": {
-    "G": 11.0,
-    "A": 9.0,
-    "+/-": 1.0,
-    "PIM": 4.0,
-    "PPP": 5.0,
-    "SOG": 64.0
-   },
-   "pts_by_cat": {
-    "G": 165.0,
-    "A": 90.0,
-    "+/-": 5.0,
-    "PIM": 10.0,
-    "PPP": 25.0,
-    "SOG": 128.0
-   }
-  },
-  {
    "owner": "MEANY",
    "player": "Miro Heiskanen",
    "team": "DAL",
@@ -3566,102 +2911,6 @@
     "PIM": 22.5,
     "PPP": 55.0,
     "SOG": 80.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Connor Hellebuyck",
-   "team": "NJ",
-   "pos": "G",
-   "elig": "G",
-   "gp": 14,
-   "points": 412.0,
-   "fpg": 29.43,
-   "stats": {
-    "W": 12.0,
-    "GA": 31.0,
-    "SV": 317.0,
-    "SHO": 1.0
-   },
-   "pts_by_cat": {
-    "W": 240.0,
-    "GA": -155.0,
-    "SV": 317.0,
-    "SHO": 10.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Joel Hofer",
-   "team": "STL",
-   "pos": "G",
-   "elig": "G",
-   "gp": 15,
-   "points": 411.0,
-   "fpg": 27.4,
-   "stats": {
-    "W": 8.0,
-    "GA": 37.0,
-    "SV": 416.0,
-    "SHO": 2.0
-   },
-   "pts_by_cat": {
-    "W": 160.0,
-    "GA": -185.0,
-    "SV": 416.0,
-    "SHO": 20.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Erik Karlsson",
-   "team": "PIT",
-   "pos": "D",
-   "elig": "D",
-   "gp": 30,
-   "points": 403.0,
-   "fpg": 13.43,
-   "stats": {
-    "G": 3.0,
-    "A": 23.0,
-    "+/-": -14.0,
-    "PIM": 8.0,
-    "PPP": 10.0,
-    "SOG": 64.0
-   },
-   "pts_by_cat": {
-    "G": 45.0,
-    "A": 230.0,
-    "+/-": -70.0,
-    "PIM": 20.0,
-    "PPP": 50.0,
-    "SOG": 128.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Dougie Hamilton",
-   "team": "NJ",
-   "pos": "D",
-   "elig": "D",
-   "gp": 30,
-   "points": 402.0,
-   "fpg": 13.4,
-   "stats": {
-    "G": 2.0,
-    "A": 14.0,
-    "+/-": 7.0,
-    "PIM": 8.0,
-    "PPP": 3.0,
-    "SOG": 81.0
-   },
-   "pts_by_cat": {
-    "G": 30.0,
-    "A": 140.0,
-    "+/-": 35.0,
-    "PIM": 20.0,
-    "PPP": 15.0,
-    "SOG": 162.0
    }
   },
   {
@@ -3765,32 +3014,6 @@
    }
   },
   {
-   "owner": "PEDRO",
-   "player": "Jakob Chychrun",
-   "team": "WSH",
-   "pos": "D",
-   "elig": "D",
-   "gp": 24,
-   "points": 379.0,
-   "fpg": 15.79,
-   "stats": {
-    "G": 3.0,
-    "A": 13.0,
-    "+/-": -6.0,
-    "PIM": 24.0,
-    "PPP": 6.0,
-    "SOG": 72.0
-   },
-   "pts_by_cat": {
-    "G": 45.0,
-    "A": 130.0,
-    "+/-": -30.0,
-    "PIM": 60.0,
-    "PPP": 30.0,
-    "SOG": 144.0
-   }
-  },
-  {
    "owner": "MEANY",
    "player": "Jacob Markstrom",
    "team": "FLA",
@@ -3839,32 +3062,6 @@
    }
   },
   {
-   "owner": "MARZ",
-   "player": "Luke Hughes",
-   "team": "NJ",
-   "pos": "D",
-   "elig": "D",
-   "gp": 22,
-   "points": 364.0,
-   "fpg": 16.55,
-   "stats": {
-    "G": 6.0,
-    "A": 8.0,
-    "+/-": 17.0,
-    "PIM": 4.0,
-    "PPP": 3.0,
-    "SOG": 42.0
-   },
-   "pts_by_cat": {
-    "G": 90.0,
-    "A": 80.0,
-    "+/-": 85.0,
-    "PIM": 10.0,
-    "PPP": 15.0,
-    "SOG": 84.0
-   }
-  },
-  {
    "owner": "PHIL",
    "player": "Adrian Kempe",
    "team": "LA",
@@ -3888,32 +3085,6 @@
     "PIM": 50.0,
     "PPP": 30.0,
     "SOG": 128.0
-   }
-  },
-  {
-   "owner": "PAT CLARK",
-   "player": "Jesper Bratt",
-   "team": "NJ",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 21,
-   "points": 362.0,
-   "fpg": 17.24,
-   "stats": {
-    "G": 3.0,
-    "A": 16.0,
-    "+/-": 11.0,
-    "PIM": 0.0,
-    "PPP": 4.0,
-    "SOG": 41.0
-   },
-   "pts_by_cat": {
-    "G": 45.0,
-    "A": 160.0,
-    "+/-": 55.0,
-    "PIM": 0.0,
-    "PPP": 20.0,
-    "SOG": 82.0
    }
   },
   {
@@ -3943,28 +3114,6 @@
    }
   },
   {
-   "owner": "MARZ",
-   "player": "Logan Thompson",
-   "team": "WSH",
-   "pos": "G",
-   "elig": "G",
-   "gp": 18,
-   "points": 340.0,
-   "fpg": 18.89,
-   "stats": {
-    "W": 9.0,
-    "GA": 51.0,
-    "SV": 405.0,
-    "SHO": 1.0
-   },
-   "pts_by_cat": {
-    "W": 180.0,
-    "GA": -255.0,
-    "SV": 405.0,
-    "SHO": 10.0
-   }
-  },
-  {
    "owner": "ADAM B",
    "player": "Brandt Clarke",
    "team": "LA",
@@ -3988,32 +3137,6 @@
     "PIM": 62.5,
     "PPP": 25.0,
     "SOG": 88.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Tom Wilson",
-   "team": "WSH",
-   "pos": "F",
-   "elig": "RW",
-   "gp": 18,
-   "points": 329.5,
-   "fpg": 18.31,
-   "stats": {
-    "G": 3.0,
-    "A": 6.0,
-    "+/-": 2.0,
-    "PIM": 57.0,
-    "PPP": 0.0,
-    "SOG": 36.0
-   },
-   "pts_by_cat": {
-    "G": 45.0,
-    "A": 60.0,
-    "+/-": 10.0,
-    "PIM": 142.5,
-    "PPP": 0.0,
-    "SOG": 72.0
    }
   },
   {
@@ -4069,58 +3192,6 @@
    }
   },
   {
-   "owner": "PAT CLARK",
-   "player": "Connor Bedard",
-   "team": "CHI",
-   "pos": "F",
-   "elig": "C,RW",
-   "gp": 14,
-   "points": 310.0,
-   "fpg": 22.14,
-   "stats": {
-    "G": 7.0,
-    "A": 10.0,
-    "+/-": -6.0,
-    "PIM": 12.0,
-    "PPP": 5.0,
-    "SOG": 40.0
-   },
-   "pts_by_cat": {
-    "G": 105.0,
-    "A": 100.0,
-    "+/-": -30.0,
-    "PIM": 30.0,
-    "PPP": 25.0,
-    "SOG": 80.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Porter Martone",
-   "team": "PHI",
-   "pos": "F",
-   "elig": "RW",
-   "gp": 29,
-   "points": 310.0,
-   "fpg": 10.69,
-   "stats": {
-    "G": 4.0,
-    "A": 7.0,
-    "+/-": -4.0,
-    "PIM": 32.0,
-    "PPP": 6.0,
-    "SOG": 45.0
-   },
-   "pts_by_cat": {
-    "G": 60.0,
-    "A": 70.0,
-    "+/-": -20.0,
-    "PIM": 80.0,
-    "PPP": 30.0,
-    "SOG": 90.0
-   }
-  },
-  {
    "owner": "FUR",
    "player": "Dylan Guenther",
    "team": "UTA",
@@ -4169,29 +3240,29 @@
    }
   },
   {
-   "owner": "PAT CLARK",
-   "player": "Shea Theodore",
-   "team": "VGK",
-   "pos": "D",
-   "elig": "D",
-   "gp": 31,
-   "points": 297.0,
-   "fpg": 9.58,
+   "owner": "ADAM B",
+   "player": "Matthew Knies",
+   "team": "CBJ",
+   "pos": "F",
+   "elig": "LW,RW",
+   "gp": 25,
+   "points": 304.0,
+   "fpg": 12.16,
    "stats": {
-    "G": 4.0,
-    "A": 7.0,
-    "+/-": 8.0,
-    "PIM": 4.0,
-    "PPP": 3.0,
-    "SOG": 51.0
+    "G": 7.0,
+    "A": 8.0,
+    "+/-": -1.0,
+    "PIM": 6.0,
+    "PPP": 5.0,
+    "SOG": 42.0
    },
    "pts_by_cat": {
-    "G": 60.0,
-    "A": 70.0,
-    "+/-": 40.0,
-    "PIM": 10.0,
-    "PPP": 15.0,
-    "SOG": 102.0
+    "G": 105.0,
+    "A": 80.0,
+    "+/-": -5.0,
+    "PIM": 15.0,
+    "PPP": 25.0,
+    "SOG": 84.0
    }
   },
   {
@@ -4221,58 +3292,6 @@
    }
   },
   {
-   "owner": "ADAM B",
-   "player": "Matthew Knies",
-   "team": "CBJ",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 24,
-   "points": 292.0,
-   "fpg": 12.17,
-   "stats": {
-    "G": 7.0,
-    "A": 7.0,
-    "+/-": -1.0,
-    "PIM": 6.0,
-    "PPP": 5.0,
-    "SOG": 41.0
-   },
-   "pts_by_cat": {
-    "G": 105.0,
-    "A": 70.0,
-    "+/-": -5.0,
-    "PIM": 15.0,
-    "PPP": 25.0,
-    "SOG": 82.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Nikita Zadorov",
-   "team": "BOS",
-   "pos": "D",
-   "elig": "D",
-   "gp": 17,
-   "points": 290.0,
-   "fpg": 17.06,
-   "stats": {
-    "G": 0.0,
-    "A": 6.0,
-    "+/-": 8.0,
-    "PIM": 64.0,
-    "PPP": 0.0,
-    "SOG": 15.0
-   },
-   "pts_by_cat": {
-    "G": 0.0,
-    "A": 60.0,
-    "+/-": 40.0,
-    "PIM": 160.0,
-    "PPP": 0.0,
-    "SOG": 30.0
-   }
-  },
-  {
    "owner": "MARZ",
    "player": "Nick Schmaltz",
    "team": "UTA",
@@ -4299,32 +3318,6 @@
    }
   },
   {
-   "owner": "PAT CLARK",
-   "player": "Will Smith",
-   "team": "SJ",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 26,
-   "points": 286.0,
-   "fpg": 11.0,
-   "stats": {
-    "G": 8.0,
-    "A": 9.0,
-    "+/-": -17.0,
-    "PIM": 10.0,
-    "PPP": 6.0,
-    "SOG": 53.0
-   },
-   "pts_by_cat": {
-    "G": 120.0,
-    "A": 90.0,
-    "+/-": -85.0,
-    "PIM": 25.0,
-    "PPP": 30.0,
-    "SOG": 106.0
-   }
-  },
-  {
    "owner": "PHIL",
    "player": "Karel Vejmelka",
    "team": "UTA",
@@ -4348,32 +3341,6 @@
   },
   {
    "owner": "PEDRO",
-   "player": "Josh Morrissey",
-   "team": "WPG",
-   "pos": "D",
-   "elig": "D",
-   "gp": 17,
-   "points": 281.0,
-   "fpg": 16.53,
-   "stats": {
-    "G": 2.0,
-    "A": 9.0,
-    "+/-": 11.0,
-    "PIM": 6.0,
-    "PPP": 3.0,
-    "SOG": 38.0
-   },
-   "pts_by_cat": {
-    "G": 30.0,
-    "A": 90.0,
-    "+/-": 55.0,
-    "PIM": 15.0,
-    "PPP": 15.0,
-    "SOG": 76.0
-   }
-  },
-  {
-   "owner": "PEDRO",
    "player": "Yaroslav Askarov",
    "team": "SJ",
    "pos": "G",
@@ -4392,58 +3359,6 @@
     "GA": -275.0,
     "SV": 433.0,
     "SHO": 0.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Mika Zibanejad",
-   "team": "NYR",
-   "pos": "F",
-   "elig": "C,RW",
-   "gp": 15,
-   "points": 275.0,
-   "fpg": 18.33,
-   "stats": {
-    "G": 6.0,
-    "A": 8.0,
-    "+/-": -2.0,
-    "PIM": 8.0,
-    "PPP": 7.0,
-    "SOG": 30.0
-   },
-   "pts_by_cat": {
-    "G": 90.0,
-    "A": 80.0,
-    "+/-": -10.0,
-    "PIM": 20.0,
-    "PPP": 35.0,
-    "SOG": 60.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Kirill Marchenko",
-   "team": "TOR",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 14,
-   "points": 271.0,
-   "fpg": 19.36,
-   "stats": {
-    "G": 6.0,
-    "A": 7.0,
-    "+/-": -3.0,
-    "PIM": 8.0,
-    "PPP": 8.0,
-    "SOG": 33.0
-   },
-   "pts_by_cat": {
-    "G": 90.0,
-    "A": 70.0,
-    "+/-": -15.0,
-    "PIM": 20.0,
-    "PPP": 40.0,
-    "SOG": 66.0
    }
   },
   {
@@ -4499,106 +3414,6 @@
    }
   },
   {
-   "owner": "PAT CLARK",
-   "player": "Jake Sanderson",
-   "team": "OTT",
-   "pos": "D",
-   "elig": "D",
-   "gp": 22,
-   "points": 262.0,
-   "fpg": 11.91,
-   "stats": {
-    "G": 2.0,
-    "A": 13.0,
-    "+/-": 2.0,
-    "PIM": 6.0,
-    "PPP": 1.0,
-    "SOG": 36.0
-   },
-   "pts_by_cat": {
-    "G": 30.0,
-    "A": 130.0,
-    "+/-": 10.0,
-    "PIM": 15.0,
-    "PPP": 5.0,
-    "SOG": 72.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Darren Raddysh",
-   "team": "TOR",
-   "pos": "D",
-   "elig": "D",
-   "gp": 12,
-   "points": 246.0,
-   "fpg": 20.5,
-   "stats": {
-    "G": 2.0,
-    "A": 10.0,
-    "+/-": -1.0,
-    "PIM": 6.0,
-    "PPP": 6.0,
-    "SOG": 38.0
-   },
-   "pts_by_cat": {
-    "G": 30.0,
-    "A": 100.0,
-    "+/-": -5.0,
-    "PIM": 15.0,
-    "PPP": 30.0,
-    "SOG": 76.0
-   }
-  },
-  {
-   "owner": "ADAM B",
-   "player": "Dylan Garand",
-   "team": "NYR",
-   "pos": "G",
-   "elig": "G",
-   "gp": 14,
-   "points": 242.0,
-   "fpg": 17.29,
-   "stats": {
-    "W": 5.0,
-    "GA": 35.0,
-    "SV": 317.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 100.0,
-    "GA": -175.0,
-    "SV": 317.0,
-    "SHO": 0.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Nico Hischier",
-   "team": "NJ",
-   "pos": "F",
-   "elig": "C",
-   "gp": 12,
-   "points": 228.0,
-   "fpg": 19.0,
-   "stats": {
-    "G": 4.0,
-    "A": 7.0,
-    "+/-": 4.0,
-    "PIM": 6.0,
-    "PPP": 5.0,
-    "SOG": 19.0
-   },
-   "pts_by_cat": {
-    "G": 60.0,
-    "A": 70.0,
-    "+/-": 20.0,
-    "PIM": 15.0,
-    "PPP": 25.0,
-    "SOG": 38.0
-   }
-  },
-  {
    "owner": "ADAM B",
    "player": "Pavel Dorofeyev",
    "team": "NYR",
@@ -4622,6 +3437,32 @@
     "PIM": 5.0,
     "PPP": 30.0,
     "SOG": 132.0
+   }
+  },
+  {
+   "owner": "ADAM B",
+   "player": "Artturi Lehkonen",
+   "team": "COL",
+   "pos": "F",
+   "elig": "LW,RW",
+   "gp": 9,
+   "points": 221.0,
+   "fpg": 24.56,
+   "stats": {
+    "G": 5.0,
+    "A": 5.0,
+    "+/-": 8.0,
+    "PIM": 0.0,
+    "PPP": 2.0,
+    "SOG": 23.0
+   },
+   "pts_by_cat": {
+    "G": 75.0,
+    "A": 50.0,
+    "+/-": 40.0,
+    "PIM": 0.0,
+    "PPP": 10.0,
+    "SOG": 46.0
    }
   },
   {
@@ -4652,80 +3493,6 @@
   },
   {
    "owner": "ADAM B",
-   "player": "Artturi Lehkonen",
-   "team": "COL",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 8,
-   "points": 210.0,
-   "fpg": 26.25,
-   "stats": {
-    "G": 5.0,
-    "A": 4.0,
-    "+/-": 9.0,
-    "PIM": 0.0,
-    "PPP": 2.0,
-    "SOG": 20.0
-   },
-   "pts_by_cat": {
-    "G": 75.0,
-    "A": 40.0,
-    "+/-": 45.0,
-    "PIM": 0.0,
-    "PPP": 10.0,
-    "SOG": 40.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Dylan Larkin",
-   "team": "MTL",
-   "pos": "F",
-   "elig": "C",
-   "gp": 15,
-   "points": 206.0,
-   "fpg": 13.73,
-   "stats": {
-    "G": 2.0,
-    "A": 5.0,
-    "+/-": 0.0,
-    "PIM": 6.0,
-    "PPP": 3.0,
-    "SOG": 48.0
-   },
-   "pts_by_cat": {
-    "G": 30.0,
-    "A": 50.0,
-    "+/-": 0.0,
-    "PIM": 15.0,
-    "PPP": 15.0,
-    "SOG": 96.0
-   }
-  },
-  {
-   "owner": "MARZ",
-   "player": "Pyotr Kochetkov",
-   "team": "CAR",
-   "pos": "G",
-   "elig": "G",
-   "gp": 8,
-   "points": 201.0,
-   "fpg": 25.12,
-   "stats": {
-    "W": 5.0,
-    "GA": 15.0,
-    "SV": 166.0,
-    "SHO": 1.0
-   },
-   "pts_by_cat": {
-    "W": 100.0,
-    "GA": -75.0,
-    "SV": 166.0,
-    "SHO": 10.0
-   }
-  },
-  {
-   "owner": "ADAM B",
    "player": "Sidney Crosby",
    "team": "PIT",
    "pos": "F",
@@ -4748,6 +3515,32 @@
     "PIM": 25.0,
     "PPP": 10.0,
     "SOG": 90.0
+   }
+  },
+  {
+   "owner": "MARZ",
+   "player": "Jackson Blake",
+   "team": "CAR",
+   "pos": "F",
+   "elig": "RW",
+   "gp": 8,
+   "points": 199.0,
+   "fpg": 24.88,
+   "stats": {
+    "G": 5.0,
+    "A": 4.0,
+    "+/-": 3.0,
+    "PIM": 2.0,
+    "PPP": 4.0,
+    "SOG": 22.0
+   },
+   "pts_by_cat": {
+    "G": 75.0,
+    "A": 40.0,
+    "+/-": 15.0,
+    "PIM": 5.0,
+    "PPP": 20.0,
+    "SOG": 44.0
    }
   },
   {
@@ -4803,125 +3596,55 @@
    }
   },
   {
-   "owner": "SCOTTY",
-   "player": "Stuart Skinner",
-   "team": "WPG",
-   "pos": "G",
-   "elig": "G",
-   "gp": 12,
-   "points": 182.0,
-   "fpg": 15.17,
-   "stats": {
-    "W": 5.0,
-    "GA": 38.0,
-    "SV": 272.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 100.0,
-    "GA": -190.0,
-    "SV": 272.0,
-    "SHO": 0.0
-   }
-  },
-  {
    "owner": "MARZ",
    "player": "Mikael Granlund",
    "team": "ANA",
    "pos": "F",
    "elig": "C,LW",
-   "gp": 11,
-   "points": 179.0,
-   "fpg": 16.27,
+   "gp": 12,
+   "points": 181.0,
+   "fpg": 15.08,
    "stats": {
     "G": 3.0,
     "A": 8.0,
-    "+/-": -3.0,
-    "PIM": 2.0,
+    "+/-": -4.0,
+    "PIM": 4.0,
     "PPP": 4.0,
-    "SOG": 22.0
+    "SOG": 23.0
    },
    "pts_by_cat": {
     "G": 45.0,
     "A": 80.0,
-    "+/-": -15.0,
-    "PIM": 5.0,
+    "+/-": -20.0,
+    "PIM": 10.0,
     "PPP": 20.0,
-    "SOG": 44.0
+    "SOG": 46.0
    }
   },
   {
-   "owner": "SCOTTY",
-   "player": "Sean Walker",
-   "team": "CAR",
-   "pos": "D",
-   "elig": "D",
-   "gp": 13,
+   "owner": "MARZ",
+   "player": "Robert Thomas",
+   "team": "STL",
+   "pos": "F",
+   "elig": "C",
+   "gp": 7,
    "points": 178.0,
-   "fpg": 13.69,
+   "fpg": 25.43,
    "stats": {
     "G": 1.0,
-    "A": 6.0,
-    "+/-": 4.0,
-    "PIM": 12.0,
+    "A": 10.0,
+    "+/-": 6.0,
+    "PIM": 4.0,
     "PPP": 1.0,
-    "SOG": 24.0
+    "SOG": 9.0
    },
    "pts_by_cat": {
     "G": 15.0,
-    "A": 60.0,
-    "+/-": 20.0,
-    "PIM": 30.0,
+    "A": 100.0,
+    "+/-": 30.0,
+    "PIM": 10.0,
     "PPP": 5.0,
-    "SOG": 48.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Vince Dunn",
-   "team": "SEA",
-   "pos": "D",
-   "elig": "D",
-   "gp": 16,
-   "points": 178.0,
-   "fpg": 11.12,
-   "stats": {
-    "G": 3.0,
-    "A": 7.0,
-    "+/-": -8.0,
-    "PIM": 6.0,
-    "PPP": 4.0,
-    "SOG": 34.0
-   },
-   "pts_by_cat": {
-    "G": 45.0,
-    "A": 70.0,
-    "+/-": -40.0,
-    "PIM": 15.0,
-    "PPP": 20.0,
-    "SOG": 68.0
-   }
-  },
-  {
-   "owner": "PAT CLARK",
-   "player": "Carter Hart",
-   "team": "VGK",
-   "pos": "G",
-   "elig": "G",
-   "gp": 10,
-   "points": 178.0,
-   "fpg": 17.8,
-   "stats": {
-    "W": 5.0,
-    "GA": 28.0,
-    "SV": 218.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 100.0,
-    "GA": -140.0,
-    "SV": 218.0,
-    "SHO": 0.0
+    "SOG": 18.0
    }
   },
   {
@@ -4944,84 +3667,6 @@
     "GA": -85.0,
     "SV": 163.0,
     "SHO": 0.0
-   }
-  },
-  {
-   "owner": "MARZ",
-   "player": "Jackson Blake",
-   "team": "CAR",
-   "pos": "F",
-   "elig": "RW",
-   "gp": 7,
-   "points": 177.0,
-   "fpg": 25.29,
-   "stats": {
-    "G": 4.0,
-    "A": 4.0,
-    "+/-": 3.0,
-    "PIM": 2.0,
-    "PPP": 3.0,
-    "SOG": 21.0
-   },
-   "pts_by_cat": {
-    "G": 60.0,
-    "A": 40.0,
-    "+/-": 15.0,
-    "PIM": 5.0,
-    "PPP": 15.0,
-    "SOG": 42.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Travis Konecny",
-   "team": "PHI",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 9,
-   "points": 175.0,
-   "fpg": 19.44,
-   "stats": {
-    "G": 3.0,
-    "A": 5.0,
-    "+/-": 0.0,
-    "PIM": 4.0,
-    "PPP": 4.0,
-    "SOG": 25.0
-   },
-   "pts_by_cat": {
-    "G": 45.0,
-    "A": 50.0,
-    "+/-": 0.0,
-    "PIM": 10.0,
-    "PPP": 20.0,
-    "SOG": 50.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Luke Evangelista",
-   "team": "NJ",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 13,
-   "points": 168.0,
-   "fpg": 12.92,
-   "stats": {
-    "G": 3.0,
-    "A": 4.0,
-    "+/-": 0.0,
-    "PIM": 8.0,
-    "PPP": 3.0,
-    "SOG": 24.0
-   },
-   "pts_by_cat": {
-    "G": 45.0,
-    "A": 40.0,
-    "+/-": 0.0,
-    "PIM": 20.0,
-    "PPP": 15.0,
-    "SOG": 48.0
    }
   },
   {
@@ -5051,32 +3696,6 @@
    }
   },
   {
-   "owner": "SCOTTY",
-   "player": "Brock Faber",
-   "team": "MIN",
-   "pos": "D",
-   "elig": "D",
-   "gp": 11,
-   "points": 161.0,
-   "fpg": 14.64,
-   "stats": {
-    "G": 2.0,
-    "A": 5.0,
-    "+/-": 9.0,
-    "PIM": 0.0,
-    "PPP": 0.0,
-    "SOG": 18.0
-   },
-   "pts_by_cat": {
-    "G": 30.0,
-    "A": 50.0,
-    "+/-": 45.0,
-    "PIM": 0.0,
-    "PPP": 0.0,
-    "SOG": 36.0
-   }
-  },
-  {
    "owner": "FUR",
    "player": "Sean Walker",
    "team": "CAR",
@@ -5100,28 +3719,6 @@
     "PIM": 15.0,
     "PPP": 0.0,
     "SOG": 36.0
-   }
-  },
-  {
-   "owner": "ADAM B",
-   "player": "Sergei Bobrovsky",
-   "team": "TOR",
-   "pos": "G",
-   "elig": "G",
-   "gp": 15,
-   "points": 147.0,
-   "fpg": 9.8,
-   "stats": {
-    "W": 2.0,
-    "GA": 55.0,
-    "SV": 382.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 40.0,
-    "GA": -275.0,
-    "SV": 382.0,
-    "SHO": 0.0
    }
   },
   {
@@ -5203,51 +3800,29 @@
    }
   },
   {
-   "owner": "SCOTTY",
-   "player": "Lukas Dostal",
-   "team": "ANA",
-   "pos": "G",
-   "elig": "G",
-   "gp": 12,
-   "points": 134.0,
-   "fpg": 11.17,
-   "stats": {
-    "W": 4.0,
-    "GA": 38.0,
-    "SV": 244.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 80.0,
-    "GA": -190.0,
-    "SV": 244.0,
-    "SHO": 0.0
-   }
-  },
-  {
    "owner": "MARZ",
-   "player": "Robert Thomas",
-   "team": "STL",
-   "pos": "F",
-   "elig": "C",
-   "gp": 6,
-   "points": 131.0,
-   "fpg": 21.83,
+   "player": "Thomas Chabot",
+   "team": "OTT",
+   "pos": "D",
+   "elig": "D",
+   "gp": 13,
+   "points": 132.0,
+   "fpg": 10.15,
    "stats": {
-    "G": 1.0,
-    "A": 7.0,
+    "G": 0.0,
+    "A": 6.0,
     "+/-": 3.0,
-    "PIM": 4.0,
+    "PIM": 8.0,
     "PPP": 1.0,
-    "SOG": 8.0
+    "SOG": 16.0
    },
    "pts_by_cat": {
-    "G": 15.0,
-    "A": 70.0,
+    "G": 0.0,
+    "A": 60.0,
     "+/-": 15.0,
-    "PIM": 10.0,
+    "PIM": 20.0,
     "PPP": 5.0,
-    "SOG": 16.0
+    "SOG": 32.0
    }
   },
   {
@@ -5256,16 +3831,16 @@
    "team": "TB",
    "pos": "D",
    "elig": "D",
-   "gp": 18,
-   "points": 128.0,
-   "fpg": 7.11,
+   "gp": 19,
+   "points": 132.0,
+   "fpg": 6.95,
    "stats": {
     "G": 3.0,
     "A": 2.0,
     "+/-": 3.0,
     "PIM": 2.0,
     "PPP": 1.0,
-    "SOG": 19.0
+    "SOG": 21.0
    },
    "pts_by_cat": {
     "G": 45.0,
@@ -5273,7 +3848,7 @@
     "+/-": 15.0,
     "PIM": 5.0,
     "PPP": 5.0,
-    "SOG": 38.0
+    "SOG": 42.0
    }
   },
   {
@@ -5295,28 +3870,6 @@
     "W": 80.0,
     "GA": -190.0,
     "SV": 233.0,
-    "SHO": 0.0
-   }
-  },
-  {
-   "owner": "ADAM B",
-   "player": "Igor Shesterkin",
-   "team": "NYR",
-   "pos": "G",
-   "elig": "G",
-   "gp": 5,
-   "points": 122.0,
-   "fpg": 24.4,
-   "stats": {
-    "W": 3.0,
-    "GA": 8.0,
-    "SV": 102.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 60.0,
-    "GA": -40.0,
-    "SV": 102.0,
     "SHO": 0.0
    }
   },
@@ -5399,32 +3952,6 @@
    }
   },
   {
-   "owner": "MARZ",
-   "player": "Thomas Chabot",
-   "team": "OTT",
-   "pos": "D",
-   "elig": "D",
-   "gp": 12,
-   "points": 105.0,
-   "fpg": 8.75,
-   "stats": {
-    "G": 0.0,
-    "A": 4.0,
-    "+/-": 3.0,
-    "PIM": 8.0,
-    "PPP": 0.0,
-    "SOG": 15.0
-   },
-   "pts_by_cat": {
-    "G": 0.0,
-    "A": 40.0,
-    "+/-": 15.0,
-    "PIM": 20.0,
-    "PPP": 0.0,
-    "SOG": 30.0
-   }
-  },
-  {
    "owner": "PHIL",
    "player": "Logan Stankoven",
    "team": "CAR",
@@ -5496,58 +4023,6 @@
     "GA": -30.0,
     "SV": 88.0,
     "SHO": 0.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Seth Jarvis",
-   "team": "CAR",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 11,
-   "points": 96.0,
-   "fpg": 8.73,
-   "stats": {
-    "G": 1.0,
-    "A": 4.0,
-    "+/-": 1.0,
-    "PIM": 0.0,
-    "PPP": 0.0,
-    "SOG": 18.0
-   },
-   "pts_by_cat": {
-    "G": 15.0,
-    "A": 40.0,
-    "+/-": 5.0,
-    "PIM": 0.0,
-    "PPP": 0.0,
-    "SOG": 36.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Brock Nelson",
-   "team": "COL",
-   "pos": "F",
-   "elig": "C",
-   "gp": 6,
-   "points": 87.0,
-   "fpg": 14.5,
-   "stats": {
-    "G": 2.0,
-    "A": 2.0,
-    "+/-": 2.0,
-    "PIM": 2.0,
-    "PPP": 0.0,
-    "SOG": 11.0
-   },
-   "pts_by_cat": {
-    "G": 30.0,
-    "A": 20.0,
-    "+/-": 10.0,
-    "PIM": 5.0,
-    "PPP": 0.0,
-    "SOG": 22.0
    }
   },
   {
@@ -5629,124 +4104,6 @@
    }
   },
   {
-   "owner": "PAT CLARK",
-   "player": "Jack Quinn",
-   "team": "BUF",
-   "pos": "F",
-   "elig": "RW",
-   "gp": 3,
-   "points": 69.0,
-   "fpg": 23.0,
-   "stats": {
-    "G": 2.0,
-    "A": 2.0,
-    "+/-": 0.0,
-    "PIM": 0.0,
-    "PPP": 1.0,
-    "SOG": 7.0
-   },
-   "pts_by_cat": {
-    "G": 30.0,
-    "A": 20.0,
-    "+/-": 0.0,
-    "PIM": 0.0,
-    "PPP": 5.0,
-    "SOG": 14.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Aleksander Barkov",
-   "team": "FLA",
-   "pos": "F",
-   "elig": "C",
-   "gp": 4,
-   "points": 63.0,
-   "fpg": 15.75,
-   "stats": {
-    "G": 1.0,
-    "A": 2.0,
-    "+/-": 3.0,
-    "PIM": 2.0,
-    "PPP": 0.0,
-    "SOG": 4.0
-   },
-   "pts_by_cat": {
-    "G": 15.0,
-    "A": 20.0,
-    "+/-": 15.0,
-    "PIM": 5.0,
-    "PPP": 0.0,
-    "SOG": 8.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Scott Wedgewood",
-   "team": "COL",
-   "pos": "G",
-   "elig": "G",
-   "gp": 4,
-   "points": 62.0,
-   "fpg": 15.5,
-   "stats": {
-    "W": 1.0,
-    "GA": 14.0,
-    "SV": 112.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 20.0,
-    "GA": -70.0,
-    "SV": 112.0,
-    "SHO": 0.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Darcy Kuemper",
-   "team": "LA",
-   "pos": "G",
-   "elig": "G",
-   "gp": 3,
-   "points": 62.0,
-   "fpg": 20.67,
-   "stats": {
-    "W": 2.0,
-    "GA": 10.0,
-    "SV": 72.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 40.0,
-    "GA": -50.0,
-    "SV": 72.0,
-    "SHO": 0.0
-   }
-  },
-  {
-   "owner": "PAT CLARK",
-   "player": "Joel Hofer",
-   "team": "STL",
-   "pos": "G",
-   "elig": "G",
-   "gp": 2,
-   "points": 62.0,
-   "fpg": 31.0,
-   "stats": {
-    "W": 1.0,
-    "GA": 2.0,
-    "SV": 42.0,
-    "SHO": 1.0
-   },
-   "pts_by_cat": {
-    "W": 20.0,
-    "GA": -10.0,
-    "SV": 42.0,
-    "SHO": 10.0
-   }
-  },
-  {
    "owner": "PHIL",
    "player": "Alex Ovechkin",
    "team": "WSH",
@@ -5770,50 +4127,6 @@
     "PIM": 0.0,
     "PPP": 0.0,
     "SOG": 16.0
-   }
-  },
-  {
-   "owner": "MARZ",
-   "player": "Brandon Bussi",
-   "team": "CAR",
-   "pos": "G",
-   "elig": "G",
-   "gp": 4,
-   "points": 61.0,
-   "fpg": 15.25,
-   "stats": {
-    "W": 2.0,
-    "GA": 12.0,
-    "SV": 81.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 40.0,
-    "GA": -60.0,
-    "SV": 81.0,
-    "SHO": 0.0
-   }
-  },
-  {
-   "owner": "MARZ",
-   "player": "Devon Levi",
-   "team": "EDM",
-   "pos": "G",
-   "elig": "G",
-   "gp": 2,
-   "points": 60.0,
-   "fpg": 30.0,
-   "stats": {
-    "W": 2.0,
-    "GA": 6.0,
-    "SV": 50.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 40.0,
-    "GA": -30.0,
-    "SV": 50.0,
-    "SHO": 0.0
    }
   },
   {
@@ -5917,25 +4230,29 @@
    }
   },
   {
-   "owner": "SCOTTY",
-   "player": "Jake Allen",
-   "team": "NJ",
-   "pos": "G",
-   "elig": "G",
-   "gp": 4,
-   "points": 52.0,
-   "fpg": 13.0,
+   "owner": "MARZ",
+   "player": "Jimmy Snuggerud",
+   "team": "STL",
+   "pos": "F",
+   "elig": "RW",
+   "gp": 1,
+   "points": 51.0,
+   "fpg": 51.0,
    "stats": {
-    "W": 2.0,
-    "GA": 14.0,
-    "SV": 82.0,
-    "SHO": 0.0
+    "G": 2.0,
+    "A": 0.0,
+    "+/-": 3.0,
+    "PIM": 0.0,
+    "PPP": 0.0,
+    "SOG": 3.0
    },
    "pts_by_cat": {
-    "W": 40.0,
-    "GA": -70.0,
-    "SV": 82.0,
-    "SHO": 0.0
+    "G": 30.0,
+    "A": 0.0,
+    "+/-": 15.0,
+    "PIM": 0.0,
+    "PPP": 0.0,
+    "SOG": 6.0
    }
   },
   {
@@ -6091,32 +4408,6 @@
    }
   },
   {
-   "owner": "PAT CLARK",
-   "player": "Brock Boeser",
-   "team": "VAN",
-   "pos": "F",
-   "elig": "LW,RW",
-   "gp": 5,
-   "points": 39.0,
-   "fpg": 7.8,
-   "stats": {
-    "G": 0.0,
-    "A": 3.0,
-    "+/-": -4.0,
-    "PIM": 2.0,
-    "PPP": 0.0,
-    "SOG": 12.0
-   },
-   "pts_by_cat": {
-    "G": 0.0,
-    "A": 30.0,
-    "+/-": -20.0,
-    "PIM": 5.0,
-    "PPP": 0.0,
-    "SOG": 24.0
-   }
-  },
-  {
    "owner": "PHIL",
    "player": "Ukko-Pekka Luukkonen",
    "team": "BUF",
@@ -6235,28 +4526,6 @@
    }
   },
   {
-   "owner": "MARZ",
-   "player": "Scott Wedgewood",
-   "team": "COL",
-   "pos": "G",
-   "elig": "G",
-   "gp": 1,
-   "points": 32.0,
-   "fpg": 32.0,
-   "stats": {
-    "W": 1.0,
-    "GA": 3.0,
-    "SV": 27.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 20.0,
-    "GA": -15.0,
-    "SV": 27.0,
-    "SHO": 0.0
-   }
-  },
-  {
    "owner": "MEANY",
    "player": "Akira Schmid",
    "team": "FLA",
@@ -6276,58 +4545,6 @@
     "GA": -10.0,
     "SV": 22.0,
     "SHO": 0.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Rasmus Andersson",
-   "team": "VGK",
-   "pos": "D",
-   "elig": "D",
-   "gp": 12,
-   "points": 30.0,
-   "fpg": 2.5,
-   "stats": {
-    "G": 1.0,
-    "A": 1.0,
-    "+/-": -11.0,
-    "PIM": 8.0,
-    "PPP": 0.0,
-    "SOG": 20.0
-   },
-   "pts_by_cat": {
-    "G": 15.0,
-    "A": 10.0,
-    "+/-": -55.0,
-    "PIM": 20.0,
-    "PPP": 0.0,
-    "SOG": 40.0
-   }
-  },
-  {
-   "owner": "PEDRO",
-   "player": "Brock Nelson",
-   "team": "COL",
-   "pos": "F",
-   "elig": "C",
-   "gp": 2,
-   "points": 30.0,
-   "fpg": 15.0,
-   "stats": {
-    "G": 0.0,
-    "A": 1.0,
-    "+/-": 1.0,
-    "PIM": 0.0,
-    "PPP": 1.0,
-    "SOG": 5.0
-   },
-   "pts_by_cat": {
-    "G": 0.0,
-    "A": 10.0,
-    "+/-": 5.0,
-    "PIM": 0.0,
-    "PPP": 5.0,
-    "SOG": 10.0
    }
   },
   {
@@ -6354,28 +4571,6 @@
     "PIM": 0.0,
     "PPP": 0.0,
     "SOG": 14.0
-   }
-  },
-  {
-   "owner": "MARZ",
-   "player": "Stuart Skinner",
-   "team": "WPG",
-   "pos": "G",
-   "elig": "G",
-   "gp": 2,
-   "points": 29.0,
-   "fpg": 14.5,
-   "stats": {
-    "W": 0.0,
-    "GA": 5.0,
-    "SV": 54.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 0.0,
-    "GA": -25.0,
-    "SV": 54.0,
-    "SHO": 0.0
    }
   },
   {
@@ -6453,32 +4648,6 @@
    }
   },
   {
-   "owner": "SCOTTY",
-   "player": "Adam Jiricek",
-   "team": "STL",
-   "pos": "D",
-   "elig": "D",
-   "gp": 6,
-   "points": 22.0,
-   "fpg": 3.67,
-   "stats": {
-    "G": 0.0,
-    "A": 1.0,
-    "+/-": -2.0,
-    "PIM": 4.0,
-    "PPP": 0.0,
-    "SOG": 6.0
-   },
-   "pts_by_cat": {
-    "G": 0.0,
-    "A": 10.0,
-    "+/-": -10.0,
-    "PIM": 10.0,
-    "PPP": 0.0,
-    "SOG": 12.0
-   }
-  },
-  {
    "owner": "PHIL",
    "player": "Gavin McKenna",
    "team": "TOR",
@@ -6502,32 +4671,6 @@
     "PIM": 5.0,
     "PPP": 0.0,
     "SOG": 12.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Blake Coleman",
-   "team": "MIN",
-   "pos": "F",
-   "elig": "C,LW",
-   "gp": 1,
-   "points": 21.0,
-   "fpg": 21.0,
-   "stats": {
-    "G": 1.0,
-    "A": 0.0,
-    "+/-": 0.0,
-    "PIM": 0.0,
-    "PPP": 0.0,
-    "SOG": 3.0
-   },
-   "pts_by_cat": {
-    "G": 15.0,
-    "A": 0.0,
-    "+/-": 0.0,
-    "PIM": 0.0,
-    "PPP": 0.0,
-    "SOG": 6.0
    }
   },
   {
@@ -6805,32 +4948,6 @@
    }
   },
   {
-   "owner": "PEDRO",
-   "player": "Stian Solberg",
-   "team": "ANA",
-   "pos": "D",
-   "elig": "D",
-   "gp": 1,
-   "points": 12.0,
-   "fpg": 12.0,
-   "stats": {
-    "G": 0.0,
-    "A": 1.0,
-    "+/-": 0.0,
-    "PIM": 0.0,
-    "PPP": 0.0,
-    "SOG": 1.0
-   },
-   "pts_by_cat": {
-    "G": 0.0,
-    "A": 10.0,
-    "+/-": 0.0,
-    "PIM": 0.0,
-    "PPP": 0.0,
-    "SOG": 2.0
-   }
-  },
-  {
    "owner": "MEANY",
    "player": "Arturs Silovs",
    "team": "PIT",
@@ -6949,28 +5066,6 @@
    }
   },
   {
-   "owner": "MARZ",
-   "player": "Tristan Jarry",
-   "team": "EDM",
-   "pos": "G",
-   "elig": "G",
-   "gp": 2,
-   "points": 5.0,
-   "fpg": 2.5,
-   "stats": {
-    "W": 0.0,
-    "GA": 9.0,
-    "SV": 50.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 0.0,
-    "GA": -45.0,
-    "SV": 50.0,
-    "SHO": 0.0
-   }
-  },
-  {
    "owner": "MEANY",
    "player": "Dustin Wolf",
    "team": "CGY",
@@ -6990,32 +5085,6 @@
     "GA": -20.0,
     "SV": 24.0,
     "SHO": 0.0
-   }
-  },
-  {
-   "owner": "SCOTTY",
-   "player": "Mark Stone",
-   "team": "VGK",
-   "pos": "F",
-   "elig": "RW",
-   "gp": 2,
-   "points": 3.0,
-   "fpg": 1.5,
-   "stats": {
-    "G": 0.0,
-    "A": 0.0,
-    "+/-": -1.0,
-    "PIM": 0.0,
-    "PPP": 0.0,
-    "SOG": 4.0
-   },
-   "pts_by_cat": {
-    "G": 0.0,
-    "A": 0.0,
-    "+/-": -5.0,
-    "PIM": 0.0,
-    "PPP": 0.0,
-    "SOG": 8.0
    }
   },
   {
@@ -7042,32 +5111,6 @@
     "PIM": 0.0,
     "PPP": 0.0,
     "SOG": 2.0
-   }
-  },
-  {
-   "owner": "PAT CLARK",
-   "player": "Bowen Byram",
-   "team": "CHI",
-   "pos": "D",
-   "elig": "D",
-   "gp": 6,
-   "points": 0.0,
-   "fpg": 0.0,
-   "stats": {
-    "G": 0.0,
-    "A": 1.0,
-    "+/-": -7.0,
-    "PIM": 4.0,
-    "PPP": 1.0,
-    "SOG": 5.0
-   },
-   "pts_by_cat": {
-    "G": 0.0,
-    "A": 10.0,
-    "+/-": -35.0,
-    "PIM": 10.0,
-    "PPP": 5.0,
-    "SOG": 10.0
    }
   },
   {
@@ -7220,28 +5263,6 @@
     "PIM": 0.0,
     "PPP": 0.0,
     "SOG": 6.0
-   }
-  },
-  {
-   "owner": "ADAM B",
-   "player": "Dustin Wolf",
-   "team": "CGY",
-   "pos": "G",
-   "elig": "G",
-   "gp": 1,
-   "points": -4.0,
-   "fpg": -4.0,
-   "stats": {
-    "W": 0.0,
-    "GA": 6.0,
-    "SV": 26.0,
-    "SHO": 0.0
-   },
-   "pts_by_cat": {
-    "W": 0.0,
-    "GA": -30.0,
-    "SV": 26.0,
-    "SHO": 0.0
    }
   },
   {
