@@ -1,5 +1,5 @@
 # Type Disgusting Reconciliation: PASS
-Updated 2026-12-14 14:38 UTC | Weeks entered: 11 | Yahoo totals verified through week 11
+Updated 2026-12-15 08:52 UTC | Weeks entered: 11 | Yahoo totals verified through week 11
 
 | Team | Free For All total | Yahoo official | Game log (daily) | Current week so far |
 |---|---|---|---|---|
